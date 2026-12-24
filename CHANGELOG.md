@@ -6,7 +6,7 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Added
 
-- Codex manifests carry `supportURL` (the Kobana help center, `shared.support` in `catalog.json`).
+- Codex manifests carry `supportURL`: the product's documentation site (`docs.<product>.kobana.com.br`).
 - `listing` in `catalog.json`: a display name and a subtitle in each language, both up to 30 characters, for plugin directories with that limit. `npm run check` enforces it, along with at most 3 example prompts of up to 128 characters and 25 keywords per plugin.
 
 ## [2.2.0] - 2026-12-24

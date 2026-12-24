@@ -209,7 +209,7 @@ for (const p of plugins) {
       category: shared.category,
       capabilities: p.docsOnly ? ["Read"] : ["Read", "Write"],
       websiteURL: p.pages.en,
-      supportURL: shared.support,
+      supportURL: p.docs.base,
       privacyPolicyURL: shared.privacyPolicy,
       termsOfServiceURL: shared.termsOfService,
       defaultPrompt: p.defaultPrompts,
