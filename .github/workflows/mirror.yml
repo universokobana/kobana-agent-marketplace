@@ -34,9 +34,10 @@ jobs:
           fail() { echo "::error::$1"; exit 1; }
           # No commit in the published history may touch internal/, where all internal material lives
           [ -z "$(git rev-list HEAD -- internal/)" ] || fail "A commit in the history touches internal/."
-          # No commit of the internal branch (current or older) may be in the history
+          # No commit of the internal branch (current or older) may be in the history. Only its first-parent line
+          # counts: main commits merged into internal (git merge --no-ff main) are not internal material.
           if git rev-parse -q --verify origin/internal >/dev/null; then
-            for c in $(git rev-list origin/internal --not refs/published/main); do
+            for c in $(git rev-list --first-parent origin/internal --not refs/published/main); do
               ! git merge-base --is-ancestor "$c" HEAD || fail "The history contains $c from the internal branch."
             done
           fi
