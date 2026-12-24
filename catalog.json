@@ -19,6 +19,7 @@
     "homepage": "https://www.kobana.com.br/en/ai/mcp-servers",
     "privacyPolicy": "https://www.kobana.com.br/en/privacy",
     "termsOfService": "https://www.kobana.com.br/en/terms",
+    "support": "https://ajuda.kobana.com.br",
     "keywords": [
       "kobana",
       "mcp",
@@ -76,6 +77,14 @@
       "product": "Banking Gateway",
       "description": "Kobana Banking Gateway for AI agents: boletos, bolepix, Pix charges, payments, Pix and TED transfers, bank accounts, balances and statements across 40+ Brazilian banks. Includes the sandbox server for safe testing.",
       "shortDescription": "Boletos, Pix, payments and transfers on 40+ Brazilian banks.",
+      "listing": {
+        "displayName": "Kobana Banking Gateway",
+        "subtitle": {
+          "en": "Boletos, Pix and transfers",
+          "pt-BR": "Boletos, Pix e transferências",
+          "es": "Boletos, Pix y transferencias"
+        }
+      },
       "keywords": [
         "banking",
         "pix",
@@ -155,6 +164,14 @@
       "product": "Automatic Billing",
       "description": "Kobana Automatic Billing for AI agents: customers, plans, subscriptions, invoices, payments, NFS-e, proposals, usage, MRR and churn for recurring billing in Brazil.",
       "shortDescription": "Subscriptions, invoices and NFS-e for recurring billing in Brazil.",
+      "listing": {
+        "displayName": "Kobana Automatic Billing",
+        "subtitle": {
+          "en": "Subscriptions, invoices, NFS-e",
+          "pt-BR": "Assinaturas, faturas e NFS-e",
+          "es": "Suscripciones, facturas, NFS-e"
+        }
+      },
       "keywords": [
         "billing",
         "subscriptions",
@@ -224,6 +241,14 @@
       "product": "Smart Finance",
       "description": "Kobana Smart Finance for AI agents: accounts payable and receivable, entries, categories, bank reconciliation, multi-company workspaces and cash flow.",
       "shortDescription": "Payables, receivables, reconciliation and cash flow.",
+      "listing": {
+        "displayName": "Kobana Smart Finance",
+        "subtitle": {
+          "en": "Bills, receivables, cash flow",
+          "pt-BR": "Contas a pagar e a receber",
+          "es": "Cuentas por pagar y cobrar"
+        }
+      },
       "keywords": [
         "accounts-payable",
         "accounts-receivable",
@@ -292,6 +317,14 @@
       "product": "Dunning",
       "description": "Kobana Dunning for AI agents: overdue charges, multichannel dunning workflows, payment agreements, disputes and the debtor portal.",
       "shortDescription": "Collections from due date to payment.",
+      "listing": {
+        "displayName": "Kobana Dunning",
+        "subtitle": {
+          "en": "Collections and negotiations",
+          "pt-BR": "Cobranças e negociações",
+          "es": "Cobranzas y negociaciones"
+        }
+      },
       "keywords": [
         "dunning",
         "collections",
@@ -356,6 +389,14 @@
       "product": "Magic Dashboard",
       "description": "Kobana Magic Dashboard for AI agents: customer portal users and invitations, team members and organization settings.",
       "shortDescription": "Customer portal users, team and organization.",
+      "listing": {
+        "displayName": "Kobana Magic Dashboard",
+        "subtitle": {
+          "en": "Customer portals and teams",
+          "pt-BR": "Portais de clientes e equipes",
+          "es": "Portales de clientes y equipos"
+        }
+      },
       "keywords": [
         "customer-portal",
         "dashboards",
@@ -419,6 +460,14 @@
       "product": "Autonomous Inbox",
       "description": "Kobana Autonomous Inbox for AI agents: inboxes, e-mails, AI agents that read and process e-mails, agent runs, webhooks and the event log.",
       "shortDescription": "Inboxes, e-mails, agents, runs and webhooks.",
+      "listing": {
+        "displayName": "Kobana Autonomous Inbox",
+        "subtitle": {
+          "en": "Inboxes, e-mails and agents",
+          "pt-BR": "Caixas, e-mails e agentes",
+          "es": "Buzones, e-mails y agentes"
+        }
+      },
       "keywords": [
         "inbox",
         "email",

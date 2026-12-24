@@ -209,6 +209,7 @@ for (const p of plugins) {
       category: shared.category,
       capabilities: p.docsOnly ? ["Read"] : ["Read", "Write"],
       websiteURL: p.pages.en,
+      supportURL: shared.support,
       privacyPolicyURL: shared.privacyPolicy,
       termsOfServiceURL: shared.termsOfService,
       defaultPrompt: p.defaultPrompts,
@@ -435,6 +436,22 @@ for (const p of plugins) {
   }
   const title = pluginTitle(p);
   if (title.length > 64) problems.push(`${p.name}: display name "${title}" exceeds 64 characters (claude.ai limit)`);
+  // Plugin directory listing limits (OpenAI Plugins Directory): name and subtitle up to 30 characters,
+  // up to 3 example prompts of 128 characters, up to 25 keywords
+  if (p.listing) {
+    if (p.listing.displayName.length > 30) problems.push(`${p.name}: listing.displayName exceeds 30 characters`);
+    for (const [lang, text] of Object.entries(p.listing.subtitle)) {
+      if (text.length > 30) problems.push(`${p.name}: listing.subtitle.${lang} exceeds 30 characters`);
+    }
+    for (const lang of Object.keys(p.i18n)) {
+      if (!p.listing.subtitle[lang]) problems.push(`${p.name}: listing.subtitle.${lang} is missing`);
+    }
+  }
+  if (p.defaultPrompts.length > 3) problems.push(`${p.name}: more than 3 defaultPrompts`);
+  for (const prompt of p.defaultPrompts) {
+    if (prompt.length > 128) problems.push(`${p.name}: defaultPrompt "${prompt}" exceeds 128 characters`);
+  }
+  if (shared.keywords.length + p.keywords.length > 25) problems.push(`${p.name}: more than 25 keywords in total`);
 }
 
 // Versions that are not generated must follow catalog.json
