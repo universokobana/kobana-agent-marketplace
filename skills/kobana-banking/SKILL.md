@@ -4,7 +4,7 @@ description: "Operate Kobana Banking Gateway through the kobana-banking MCP serv
 license: MIT
 metadata:
   author: Kobana
-  version: "2.1.0"
+  version: "2.2.0"
 ---
 
 # Kobana Banking Gateway

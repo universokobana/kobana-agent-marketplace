@@ -4,7 +4,7 @@ description: "Operate Kobana Magic Dashboard through the kobana-dashboards MCP s
 license: MIT
 metadata:
   author: Kobana
-  version: "2.1.0"
+  version: "2.2.0"
 ---
 
 # Kobana Magic Dashboard

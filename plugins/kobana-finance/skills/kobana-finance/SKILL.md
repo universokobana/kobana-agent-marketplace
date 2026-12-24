@@ -4,7 +4,7 @@ description: "Operate Kobana Smart Finance through the kobana-finance MCP server
 license: MIT
 metadata:
   author: Kobana
-  version: "2.1.0"
+  version: "2.2.0"
 ---
 
 # Kobana Smart Finance

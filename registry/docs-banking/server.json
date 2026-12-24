@@ -3,7 +3,7 @@
   "name": "br.com.kobana/docs-banking",
   "title": "Kobana Banking Gateway Docs",
   "description": "Public, read-only search of the Kobana Banking Gateway documentation. No sign-in.",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "websiteUrl": "https://docs.banking.kobana.com.br/en",
   "repository": {
     "url": "https://github.com/universokobana/kobana-agent-marketplace",

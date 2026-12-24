@@ -3,7 +3,7 @@
   "name": "br.com.kobana/docs-inbox",
   "title": "Kobana Autonomous Inbox Docs",
   "description": "Public, read-only search of the Kobana Autonomous Inbox documentation. No sign-in.",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "websiteUrl": "https://docs.inbox.kobana.com.br/en",
   "repository": {
     "url": "https://github.com/universokobana/kobana-agent-marketplace",

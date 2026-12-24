@@ -4,7 +4,7 @@ description: "Answer questions about Kobana products, the Kobana REST API and th
 license: MIT
 metadata:
   author: Kobana
-  version: "2.1.0"
+  version: "2.2.0"
 ---
 
 # Kobana Documentation

@@ -4,10 +4,16 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+## [2.2.0] - 2026-12-24
+
 ### Added
 
 - `kobana-docs` plugin with the nine public documentation MCP servers (no sign-in, read-only): Banking Gateway, Automatic Billing, Smart Finance, Dunning, Magic Dashboard, Autonomous Inbox, Hub, Kadu and the Kobana CLI (`https://cli.kobana.com.br/mcp`). Each has a `registry/docs-*/server.json`.
 - Plugins can set `docsOnly` in `catalog.json` for public servers without OAuth: README text, security notes and the Codex capabilities follow.
+
+### Fixed
+
+- Codex rejected the marketplace (`unknown variant ON_FIRST_USE`): `.agents/plugins/marketplace.json` now sets `"authentication": "ON_USE"`, one of the values Codex accepts.
 
 ## [2.1.0] - 2026-10-28
 
@@ -105,7 +111,8 @@ All notable changes to this project are documented in this file. The format is b
 - Manifests for Agent Plugins 1.0, Claude Code, OpenAI Codex, Cursor, Gemini CLI and the official MCP Registry, generated from `catalog.json`.
 - Install guides for 29 clients in English, Portuguese and Spanish.
 
-[Unreleased]: https://github.com/universokobana/kobana-agent-marketplace/compare/v2.1.0...HEAD
+[Unreleased]: https://github.com/universokobana/kobana-agent-marketplace/compare/v2.2.0...HEAD
+[2.2.0]: https://github.com/universokobana/kobana-agent-marketplace/compare/v2.1.0...v2.2.0
 [2.1.0]: https://github.com/universokobana/kobana-agent-marketplace/compare/v2.0.8...v2.1.0
 [2.0.8]: https://github.com/universokobana/kobana-agent-marketplace/compare/v2.0.7...v2.0.8
 [2.0.7]: https://github.com/universokobana/kobana-agent-marketplace/compare/v2.0.6...v2.0.7

@@ -3,7 +3,7 @@
   "name": "br.com.kobana/docs-cli",
   "title": "Kobana CLI Docs",
   "description": "Public, read-only search of the Kobana CLI documentation. No sign-in.",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "websiteUrl": "https://cli.kobana.com.br/en",
   "repository": {
     "url": "https://github.com/universokobana/kobana-agent-marketplace",

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "kobana-inbox",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "Kobana Autonomous Inbox for AI agents: inboxes, e-mails, AI agents that read and process e-mails, agent runs, webhooks and the event log.",
   "author": {
     "name": "Kobana",

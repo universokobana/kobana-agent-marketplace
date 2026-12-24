@@ -4,7 +4,7 @@ description: "Operate Kobana Automatic Billing through the kobana-billing MCP se
 license: MIT
 metadata:
   author: Kobana
-  version: "2.1.0"
+  version: "2.2.0"
 ---
 
 # Kobana Automatic Billing

@@ -328,7 +328,7 @@ files[".agents/plugins/marketplace.json"] = {
   plugins: plugins.map((p) => ({
     name: p.name,
     source: { source: "local", path: `./plugins/${p.name}` },
-    policy: { installation: "AVAILABLE", authentication: "ON_FIRST_USE" },
+    policy: { installation: "AVAILABLE", authentication: "ON_USE" },
     category: shared.category,
   })),
 };
