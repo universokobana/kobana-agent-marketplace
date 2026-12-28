@@ -1,0 +1,82 @@
+name: MCP Registry
+
+# Publishes registry/*/server.json to the official MCP Registry (registry.modelcontextprotocol.io) when a release tag is
+# pushed. Runs only in the maintainers' repository. Versions already published are skipped, so it is safe to run again.
+# The key is saved with `npm run registry:secret`.
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mcp-registry
+  cancel-in-progress: false
+
+env:
+  REGISTRY: https://registry.modelcontextprotocol.io
+  PUBLISHER_VERSION: 1.8.45
+  PUBLISHER_SHA256: bc5788bfe84a5766eaed844a17116c12dc4ea1e90d840fa2fa723f7561d05a83
+
+jobs:
+  publish:
+    if: >-
+      github.repository_owner == 'universokobana' &&
+      github.repository != 'universokobana/kobana-agent-marketplace' &&
+      (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check the release
+        run: |
+          npm run check
+          case "$GITHUB_REF" in refs/tags/*)
+            version=$(node -p 'require("./package.json").version')
+            [ "$GITHUB_REF_NAME" = "v$version" ] || { echo "::error::The tag is $GITHUB_REF_NAME, but the version is $version."; exit 1; }
+            git merge-base --is-ancestor HEAD origin/main || { echo "::error::The tag points to a commit that is not on main."; exit 1; } ;;
+          esac
+      - name: Install mcp-publisher
+        run: |
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/mcp-publisher.tar.gz" \
+            "https://github.com/modelcontextprotocol/registry/releases/download/v$PUBLISHER_VERSION/mcp-publisher_linux_amd64.tar.gz"
+          echo "$PUBLISHER_SHA256  $RUNNER_TEMP/mcp-publisher.tar.gz" | sha256sum --check
+          mkdir -p "$RUNNER_TEMP/bin"
+          tar -xzf "$RUNNER_TEMP/mcp-publisher.tar.gz" -C "$RUNNER_TEMP/bin" mcp-publisher
+          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
+      - name: Log in with the domain key
+        env:
+          MCP_REGISTRY_PRIVATE_KEY: ${{ secrets.MCP_REGISTRY_PRIVATE_KEY }}
+        run: |
+          [ -n "$MCP_REGISTRY_PRIVATE_KEY" ] || { echo "::error::The MCP_REGISTRY_PRIVATE_KEY secret is missing. Save it with: npm run registry:secret -- <key.pem>"; exit 1; }
+          umask 077
+          key="$RUNNER_TEMP/registry-key.hex"
+          trap 'rm -f "$key"' EXIT
+          # The CLI takes the raw key in hex: the last 32 bytes of the DER encoding
+          printf '%s\n' "$MCP_REGISTRY_PRIVATE_KEY" | openssl pkey -outform DER | tail -c 32 | od -An -v -tx1 | tr -d ' \n' > "$key"
+          mcp-publisher login dns --registry "$REGISTRY" --domain kobana.com.br --private-key-file "$key"
+      - name: Publish the servers
+        run: |
+          failed=0
+          for dir in registry/*/; do
+            name=$(node -p 'require("./" + process.argv[1] + "server.json").name' "$dir")
+            version=$(node -p 'require("./" + process.argv[1] + "server.json").version' "$dir")
+            status=$(curl -sS --retry 3 -o /dev/null -w '%{http_code}' "$REGISTRY/v0/servers/${name/\//%2F}/versions/$version") || status=error
+            case "$status" in
+              200) echo "$name $version is already published" ;;
+              404) (cd "$dir" && mcp-publisher publish) || { echo "::error::Could not publish $name $version."; failed=1; } ;;
+              *) echo "::error::The registry answered $status for $name $version."; failed=1 ;;
+            esac
+          done
+          exit $failed
+      - name: Log out
+        if: always()
+        run: mcp-publisher logout || true

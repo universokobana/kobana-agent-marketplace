@@ -15,6 +15,7 @@
     "generate": "node scripts/generate.mjs",
     "check": "node scripts/generate.mjs --check",
     "prepare": "node scripts/setup-remotes.mjs",
-    "setup": "node scripts/setup-remotes.mjs"
+    "setup": "node scripts/setup-remotes.mjs",
+    "registry:secret": "node scripts/set-registry-secret.mjs"
   }
 }
