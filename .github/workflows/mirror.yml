@@ -56,6 +56,9 @@ jobs:
           export GIT_SSH_COMMAND="ssh -i ~/.ssh/public_mirror -o IdentitiesOnly=yes"
           # main also carries the release tags already on it (GitHub starts no run when more than three tags are pushed at once)
           refs="$GITHUB_REF:$GITHUB_REF"
+          # checkout leaves an annotated tag pointing straight at the commit: restore the real tag, which the run for main
+          # may have published already. A tag that really differs is still rejected.
+          case "$GITHUB_REF" in refs/tags/*) git fetch --force origin "$GITHUB_REF:$GITHUB_REF" ;; esac
           if [ "$GITHUB_REF" = refs/heads/main ]; then
             for t in $(git tag --merged HEAD --list 'v*'); do refs="$refs refs/tags/$t:refs/tags/$t"; done
           fi
