@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "kobana-docs",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "description": "Kobana documentation for AI agents: public, read-only MCP servers that search and read the docs of every Kobana product and of the Kobana CLI. No sign-in and no account access.",
   "author": {
     "name": "Kobana",

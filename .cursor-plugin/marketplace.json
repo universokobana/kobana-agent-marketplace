@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Official Kobana plugins for AI agents: one plugin per product, each with its remote MCP server and skills. Banking Gateway, Automatic Billing, Smart Finance, Dunning, Magic Dashboard and Autonomous Inbox.",
-    "version": "2.2.0"
+    "version": "2.3.0"
   },
   "plugins": [
     {

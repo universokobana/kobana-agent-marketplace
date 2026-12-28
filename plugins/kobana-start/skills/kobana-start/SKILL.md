@@ -4,7 +4,7 @@ description: "Get to know Kobana, choose the right product, see prices, open a K
 license: MIT
 metadata:
   author: Kobana
-  version: "2.2.0"
+  version: "2.3.0"
 ---
 
 # Getting started with Kobana

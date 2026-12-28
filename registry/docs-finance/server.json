@@ -3,7 +3,7 @@
   "name": "br.com.kobana/docs-finance",
   "title": "Kobana Smart Finance Docs",
   "description": "Public, read-only search of the Kobana Smart Finance documentation. No sign-in.",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "websiteUrl": "https://docs.finance.kobana.com.br/en",
   "repository": {
     "url": "https://github.com/universokobana/kobana-agent-marketplace",

@@ -3,7 +3,7 @@
   "name": "br.com.kobana/start",
   "title": "Kobana",
   "description": "Get to know Kobana, compare products and prices, open an account and subscribe. No sign-in.",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "websiteUrl": "https://www.kobana.com.br/en/ai/mcp-servers",
   "repository": {
     "url": "https://github.com/universokobana/kobana-agent-marketplace",

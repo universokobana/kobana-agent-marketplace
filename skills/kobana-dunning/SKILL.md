@@ -4,7 +4,7 @@ description: "Operate Kobana Dunning (Régua de Cobrança) through the kobana-du
 license: MIT
 metadata:
   author: Kobana
-  version: "2.2.0"
+  version: "2.3.0"
 ---
 
 # Kobana Dunning

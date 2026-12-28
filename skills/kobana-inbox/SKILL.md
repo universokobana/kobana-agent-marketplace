@@ -4,7 +4,7 @@ description: "Operate Kobana Autonomous Inbox through the kobana-inbox MCP serve
 license: MIT
 metadata:
   author: Kobana
-  version: "2.2.0"
+  version: "2.3.0"
 ---
 
 # Kobana Autonomous Inbox

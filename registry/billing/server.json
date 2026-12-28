@@ -3,7 +3,7 @@
   "name": "br.com.kobana/billing",
   "title": "Kobana Automatic Billing",
   "description": "Customers, subscriptions, invoices, NFS-e and proposals in Kobana Automatic Billing.",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "websiteUrl": "https://docs.billing.kobana.com.br/en/mcp/overview/introduction",
   "repository": {
     "url": "https://github.com/universokobana/kobana-agent-marketplace",

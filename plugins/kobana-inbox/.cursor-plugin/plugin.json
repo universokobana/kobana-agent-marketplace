@@ -1,6 +1,6 @@
 {
   "name": "kobana-inbox",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "description": "Kobana Autonomous Inbox for AI agents: inboxes, e-mails, AI agents that read and process e-mails, agent runs, webhooks and the event log.",
   "author": {
     "name": "Kobana",
