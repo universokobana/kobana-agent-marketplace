@@ -1,0 +1,50 @@
+{
+  "name": "kobana-start",
+  "version": "2.2.0",
+  "description": "Get to know Kobana from your AI agent: what each product does, how it is priced and how it works. Open a Kobana account, subscribe to a plan or ask for a proposal. Public MCP server, no sign-in and no access to existing accounts.",
+  "author": {
+    "name": "Kobana",
+    "email": "contato@kobana.com.br",
+    "url": "https://www.kobana.com.br/en"
+  },
+  "homepage": "https://www.kobana.com.br/en/ai/mcp-servers",
+  "repository": "https://github.com/universokobana/kobana-agent-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "kobana",
+    "mcp",
+    "finance",
+    "fintech",
+    "brazil",
+    "pricing",
+    "signup",
+    "onboarding",
+    "plans",
+    "products"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Kobana - Get Started / Comece Aqui",
+    "shortDescription": "Get to know Kobana, open an account and subscribe.",
+    "longDescription": "Get to know Kobana from your AI agent: what each product does, how it is priced and how it works. Open a Kobana account, subscribe to a plan or ask for a proposal. Public MCP server, no sign-in and no access to existing accounts.",
+    "developerName": "Kobana",
+    "category": "Finance",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://www.kobana.com.br/en/ai/mcp-servers",
+    "supportURL": "https://www.kobana.com.br",
+    "privacyPolicyURL": "https://www.kobana.com.br/en/privacy",
+    "termsOfServiceURL": "https://www.kobana.com.br/en/terms",
+    "defaultPrompt": [
+      "What does Kobana do, and which product fits my company?",
+      "How much does Kobana Automatic Billing cost?",
+      "I want to open a Kobana account."
+    ],
+    "brandColor": "#D3FD54",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

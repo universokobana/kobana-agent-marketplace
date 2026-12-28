@@ -5,6 +5,18 @@
   },
   "plugins": [
     {
+      "name": "kobana-start",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kobana-start"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Finance"
+    },
+    {
       "name": "kobana-banking",
       "source": {
         "source": "local",

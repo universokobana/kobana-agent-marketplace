@@ -10,6 +10,11 @@
   },
   "plugins": [
     {
+      "name": "kobana-start",
+      "source": "plugins/kobana-start",
+      "description": "Get to know Kobana from your AI agent: what each product does, how it is priced and how it works. Open a Kobana account, subscribe to a plan or ask for a proposal. Public MCP server, no sign-in and no access to existing accounts."
+    },
+    {
       "name": "kobana-banking",
       "source": "plugins/kobana-banking",
       "description": "Kobana Banking Gateway for AI agents: boletos, bolepix, Pix charges, payments, Pix and TED transfers, bank accounts, balances and statements across 40+ Brazilian banks. Includes the sandbox server for safe testing."

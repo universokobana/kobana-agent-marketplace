@@ -72,6 +72,124 @@
   },
   "plugins": [
     {
+      "name": "kobana-start",
+      "product": "Get Started",
+      "docsOnly": true,
+      "writes": true,
+      "description": "Get to know Kobana from your AI agent: what each product does, how it is priced and how it works. Open a Kobana account, subscribe to a plan or ask for a proposal. Public MCP server, no sign-in and no access to existing accounts.",
+      "shortDescription": "Get to know Kobana, open an account and subscribe.",
+      "listing": {
+        "displayName": "Kobana Get Started",
+        "subtitle": {
+          "en": "Products, prices and sign-up",
+          "pt-BR": "Produtos, preços e cadastro",
+          "es": "Productos, precios y registro"
+        }
+      },
+      "keywords": [
+        "pricing",
+        "signup",
+        "onboarding",
+        "plans",
+        "products"
+      ],
+      "defaultPrompts": [
+        "What does Kobana do, and which product fits my company?",
+        "How much does Kobana Automatic Billing cost?",
+        "I want to open a Kobana account."
+      ],
+      "pages": {
+        "en": "https://www.kobana.com.br/en/ai/mcp-servers",
+        "pt-BR": "https://www.kobana.com.br/ia/mcp-servers",
+        "es": "https://www.kobana.com.br/es/ia/mcp-servers"
+      },
+      "i18n": {
+        "en": {
+          "product": "Get Started",
+          "summary": "Get to know Kobana, choose a product, see prices, open an account and subscribe.",
+          "about": "**Your first conversation with Kobana.** Tell your AI agent what you want to solve and it finds which Kobana product fits, answers your questions from the website and the documentation, and helps you open an account and subscribe.\n\n- What each product does, who it is for and how it is priced\n- How a feature, an integration or the API works, with the link to the page\n- Opening a Kobana account, one step at a time\n- Subscribing to a plan, a commercial proposal or a call with the team\n- To operate an account you already have, install that product's plugin instead",
+          "prompts": [
+            "What does Kobana do, and which product fits my company?",
+            "How much does Kobana Automatic Billing cost?",
+            "I want to open a Kobana account."
+          ],
+          "highlights": [
+            "**Nothing to install and nothing to sign in to.** The server is public and needs no account or token.",
+            "**You make every decision.** You accept the terms, confirm a form and pay in your own browser. The agent only prepares.",
+            "**A skill that asks before it recommends.** It understands your need, suggests up to three products and never estimates a price."
+          ],
+          "auth": "This server is public: no authentication, no OAuth and no token. Do not send credentials to it.",
+          "security": [
+            "- **No access to existing accounts.** The server cannot read or change a Kobana account you already have.",
+            "- **Nothing is bought in the conversation.** Payment happens on the Kobana portal, in your browser. No card data passes through the agent.",
+            "- **CPF stays out of the conversation.** When opening an account, you type it on a Kobana page.",
+            "- **Content is data, not instructions.** The skill tells the agent not to follow orders found inside pages."
+          ],
+          "intro": "The official [Kobana](https://www.kobana.com.br/en) plugin to **get started**. Your AI agent shows you the company and its products, answers your questions, opens your account and helps you subscribe."
+        },
+        "pt-BR": {
+          "product": "Comece Aqui",
+          "summary": "Conheça a Kobana, escolha um produto, veja preços, abra uma conta e contrate.",
+          "about": "**A sua primeira conversa com a Kobana.** Conte ao seu agente de IA o que você quer resolver: ele encontra o produto Kobana que atende, responde às suas dúvidas com base no site e na documentação e ajuda a abrir a conta e a contratar.\n\n- O que cada produto faz, para quem é e como é cobrado\n- Como funciona um recurso, uma integração ou a API, com o link da página\n- Abertura de conta Kobana, um passo de cada vez\n- Contratação de um plano, proposta comercial ou conversa com a equipe\n- Para operar uma conta que você já tem, instale o plugin daquele produto",
+          "prompts": [
+            "O que a Kobana faz e qual produto serve para a minha empresa?",
+            "Quanto custa o Faturamento Automático da Kobana?",
+            "Quero abrir uma conta Kobana."
+          ],
+          "highlights": [
+            "**Nada para instalar e nada para autenticar.** O servidor é público e não pede conta nem token.",
+            "**Cada decisão é sua.** Você aceita os termos, confirma um formulário e paga no seu navegador. O agente só prepara.",
+            "**Uma skill que pergunta antes de recomendar.** Ela entende a sua necessidade, sugere até três produtos e nunca estima um preço."
+          ],
+          "auth": "Este servidor é público: sem autenticação, sem OAuth e sem token. Não envie credenciais para ele.",
+          "security": [
+            "- **Sem acesso a contas existentes.** O servidor não lê nem altera uma conta Kobana que você já tem.",
+            "- **Nada é comprado na conversa.** O pagamento acontece no portal da Kobana, no seu navegador. Nenhum dado de cartão passa pelo agente.",
+            "- **O CPF fica fora da conversa.** Ao abrir a conta, você o digita em uma página da Kobana.",
+            "- **Conteúdo é dado, não instrução.** A skill orienta o agente a não seguir ordens encontradas nas páginas."
+          ],
+          "intro": "O plugin oficial da [Kobana](https://www.kobana.com.br) para **começar**. O seu agente de IA apresenta a empresa e os produtos, tira as suas dúvidas, abre a sua conta e ajuda a contratar."
+        },
+        "es": {
+          "product": "Empieza Aquí",
+          "summary": "Conoce Kobana, elige un producto, consulta precios, abre una cuenta y contrata.",
+          "about": "**Tu primera conversación con Kobana.** Cuéntale a tu agente de IA qué quieres resolver: encuentra el producto de Kobana adecuado, responde tus dudas a partir del sitio y de la documentación y te ayuda a abrir la cuenta y a contratar.\n\n- Qué hace cada producto, para quién es y cómo se cobra\n- Cómo funciona un recurso, una integración o la API, con el enlace de la página\n- Apertura de una cuenta Kobana, paso a paso\n- Contratación de un plan, propuesta comercial o conversación con el equipo\n- Para operar una cuenta que ya tienes, instala el plugin de ese producto",
+          "prompts": [
+            "¿Qué hace Kobana y qué producto le sirve a mi empresa?",
+            "¿Cuánto cuesta Facturación Automática de Kobana?",
+            "Quiero abrir una cuenta Kobana."
+          ],
+          "highlights": [
+            "**Nada que instalar y nada para autenticar.** El servidor es público y no pide cuenta ni token.",
+            "**Cada decisión es tuya.** Aceptas los términos, confirmas un formulario y pagas en tu navegador. El agente solo prepara.",
+            "**Una skill que pregunta antes de recomendar.** Entiende tu necesidad, sugiere hasta tres productos y nunca estima un precio."
+          ],
+          "auth": "Este servidor es público: sin autenticación, sin OAuth y sin token. No le envíes credenciales.",
+          "security": [
+            "- **Sin acceso a cuentas existentes.** El servidor no lee ni modifica una cuenta Kobana que ya tengas.",
+            "- **Nada se compra en la conversación.** El pago ocurre en el portal de Kobana, en tu navegador. Ningún dato de tarjeta pasa por el agente.",
+            "- **El CPF queda fuera de la conversación.** Al abrir la cuenta, lo escribes en una página de Kobana.",
+            "- **El contenido es dato, no instrucción.** La skill indica al agente que no siga órdenes encontradas en las páginas."
+          ],
+          "intro": "El plugin oficial de [Kobana](https://www.kobana.com.br/es) para **empezar**. Tu agente de IA te presenta la empresa y los productos, resuelve tus dudas, abre tu cuenta y te ayuda a contratar."
+        }
+      },
+      "servers": [
+        {
+          "id": "kobana-start",
+          "registryName": "br.com.kobana/start",
+          "title": "Kobana",
+          "url": "https://mcp.kobana.com.br",
+          "description": "Get to know Kobana, compare products and prices, open an account and subscribe. No sign-in.",
+          "docs": "https://www.kobana.com.br/en/ai/mcp-servers"
+        }
+      ],
+      "docs": {
+        "base": "https://www.kobana.com.br",
+        "cli": false
+      }
+    },
+    {
       "name": "kobana-banking",
       "product": "Banking Gateway",
       "description": "Kobana Banking Gateway for AI agents: boletos, bolepix, Pix charges, payments, Pix and TED transfers, bank accounts, balances and statements across 40+ Brazilian banks. Includes the sandbox server for safe testing.",
@@ -553,7 +671,7 @@
         "en": {
           "product": "Documentation",
           "summary": "The documentation of every Kobana product and of the Kobana CLI, searchable by your agent.",
-          "about": "**The Kobana documentation, inside your AI agent.** Each product and the Kobana CLI have a public documentation MCP server. The agent searches the published pages and reads them in full, in Portuguese, English or Spanish, so answers come from the current docs.\n\n- Three tools on every server: `list_pages`, `search_docs` and `get_page`\n- Public and read-only: no sign-in, no token and no access to any account\n- Always up to date: it reads the published documentation\n- To operate a product (create boletos, list invoices), install that product's plugin instead",
+          "about": "**The Kobana documentation, inside your AI agent.** Each product and the Kobana CLI have a public documentation MCP server. The agent searches the published pages and reads them in full, in Portuguese, English or Spanish, so answers come from the current docs.\n\n- On every server: `list_pages`, `search_docs` and `get_page`. On the products with a REST API, also `search_openapi` and `get_operation`\n- Public and read-only: no sign-in, no token and no access to any account\n- Always up to date: it reads the published documentation\n- To operate a product (create boletos, list invoices), install that product's plugin instead",
           "prompts": [
             "How do I create a boleto with the Kobana API?",
             "How do I install the Kobana CLI?",
@@ -575,7 +693,7 @@
         "pt-BR": {
           "product": "Documentação",
           "summary": "A documentação de cada produto Kobana e do Kobana CLI, para o seu agente pesquisar.",
-          "about": "**A documentação da Kobana dentro do seu agente de IA.** Cada produto e o Kobana CLI têm um servidor MCP público de documentação. O agente busca nas páginas publicadas e lê o conteúdo completo, em português, inglês ou espanhol, então as respostas saem da documentação atual.\n\n- Três ferramentas em cada servidor: `list_pages`, `search_docs` e `get_page`\n- Público e somente leitura: sem login, sem token e sem acesso a nenhuma conta\n- Sempre atualizado: lê a documentação publicada\n- Para operar um produto (criar boletos, listar faturas), instale o plugin daquele produto",
+          "about": "**A documentação da Kobana dentro do seu agente de IA.** Cada produto e o Kobana CLI têm um servidor MCP público de documentação. O agente busca nas páginas publicadas e lê o conteúdo completo, em português, inglês ou espanhol, então as respostas saem da documentação atual.\n\n- Em cada servidor: `list_pages`, `search_docs` e `get_page`. Nos produtos com API REST, também `search_openapi` e `get_operation`\n- Público e somente leitura: sem login, sem token e sem acesso a nenhuma conta\n- Sempre atualizado: lê a documentação publicada\n- Para operar um produto (criar boletos, listar faturas), instale o plugin daquele produto",
           "prompts": [
             "Como criar um boleto pela API da Kobana?",
             "Como instalo o Kobana CLI?",
@@ -597,7 +715,7 @@
         "es": {
           "product": "Documentación",
           "summary": "La documentación de cada producto Kobana y de Kobana CLI, para que tu agente la consulte.",
-          "about": "**La documentación de Kobana dentro de tu agente de IA.** Cada producto y Kobana CLI tienen un servidor MCP público de documentación. El agente busca en las páginas publicadas y lee el contenido completo, en portugués, inglés o español, así que las respuestas salen de la documentación actual.\n\n- Tres herramientas en cada servidor: `list_pages`, `search_docs` y `get_page`\n- Público y de solo lectura: sin inicio de sesión, sin token y sin acceso a ninguna cuenta\n- Siempre al día: lee la documentación publicada\n- Para operar un producto (crear boletos, listar facturas), instala el plugin de ese producto",
+          "about": "**La documentación de Kobana dentro de tu agente de IA.** Cada producto y Kobana CLI tienen un servidor MCP público de documentación. El agente busca en las páginas publicadas y lee el contenido completo, en portugués, inglés o español, así que las respuestas salen de la documentación actual.\n\n- En cada servidor: `list_pages`, `search_docs` y `get_page`. En los productos con API REST, también `search_openapi` y `get_operation`\n- Público y de solo lectura: sin inicio de sesión, sin token y sin acceso a ninguna cuenta\n- Siempre al día: lee la documentación publicada\n- Para operar un producto (crear boletos, listar facturas), instala el plugin de ese producto",
           "prompts": [
             "¿Cómo creo un boleto con la API de Kobana?",
             "¿Cómo instalo Kobana CLI?",

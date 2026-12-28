@@ -125,9 +125,13 @@ Cada producto tiene su propio servidor MCP remoto: Streamable HTTP, sin estado, 
 
 Solo el Gateway Bancario tiene sandbox, con cuentas y tokens propios, separados de producción. En Inbox Autónomo, si tu cuenta tiene más de un workspace, elígelo en la conexión con el header `X-Workspace-Id`. La cantidad de herramientas que ves depende de los scopes que concedas y de tus permisos.
 
+### ¿Aún no eres cliente?
+
+`https://mcp.kobana.com.br` es un **servidor MCP público**, sin inicio de sesión, para conocer Kobana: productos, precios, documentación, apertura de cuenta y contratación. Es el plugin `kobana-start`. No accede a cuentas existentes.
+
 ### Servidores de documentación
 
-Cada producto y Kobana CLI también publican un **servidor MCP público de documentación**: Streamable HTTP, de solo lectura, sin inicio de sesión y sin acceso a ninguna cuenta, con las herramientas `list_pages`, `search_docs` y `get_page`. La URL termina en `/mcp`. Todos están en el plugin `kobana-docs`.
+Cada producto y Kobana CLI también publican un **servidor MCP público de documentación**: Streamable HTTP, de solo lectura, sin inicio de sesión y sin acceso a ninguna cuenta, con las herramientas `list_pages`, `search_docs` y `get_page`, más `search_openapi` y `get_operation` en los productos con API REST. La URL termina en `/mcp`. Todos están en el plugin `kobana-docs`.
 
 | Documentación de | Nombre del servidor | URL |
 |---|---|---|
@@ -156,6 +160,7 @@ Agrega el marketplace una vez y luego instala el plugin de cada producto que usa
 /plugin install kobana-dunning@kobana-agent-marketplace
 /plugin install kobana-dashboards@kobana-agent-marketplace
 /plugin install kobana-inbox@kobana-agent-marketplace
+/plugin install kobana-start@kobana-agent-marketplace
 /plugin install kobana-docs@kobana-agent-marketplace
 ```
 
@@ -197,6 +202,7 @@ Cada producto es un plugin independiente, con su servidor MCP y una skill que le
 | [`kobana-dunning`](plugins/kobana-dunning/README.es.md) | Regla de Cobranza | `kobana-dunning` | Cobros vencidos, reglas de cobranza, acuerdos y disputas |
 | [`kobana-dashboards`](plugins/kobana-dashboards/README.es.md) | Dashboard Mágico | `kobana-dashboards` | Usuarios del portal, equipo y organización |
 | [`kobana-inbox`](plugins/kobana-inbox/README.es.md) | Inbox Autónomo | `kobana-inbox` | Bandejas de entrada, correos, agentes, ejecuciones de agentes y webhooks |
+| [`kobana-start`](plugins/kobana-start/README.es.md) | Empieza Aquí | `kobana-start` | Conocer Kobana, elegir un producto, ver precios, abrir una cuenta y contratar |
 | [`kobana-docs`](plugins/kobana-docs/README.es.md) | Documentación | `kobana-docs-*` | Búsqueda y lectura de la documentación de cada producto y del CLI |
 
 ¿Solo quieres las skills? También están en [`skills/`](skills), listas para cualquier cliente compatible con [Agent Skills](https://agentskills.io).

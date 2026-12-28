@@ -30,7 +30,7 @@ The official [Kobana](https://www.kobana.com.br/en) **Documentation** plugin. Yo
 
 **The Kobana documentation, inside your AI agent.** Each product and the Kobana CLI have a public documentation MCP server. The agent searches the published pages and reads them in full, in Portuguese, English or Spanish, so answers come from the current docs.
 
-- Three tools on every server: `list_pages`, `search_docs` and `get_page`
+- On every server: `list_pages`, `search_docs` and `get_page`. On the products with a REST API, also `search_openapi` and `get_operation`
 - Public and read-only: no sign-in, no token and no access to any account
 - Always up to date: it reads the published documentation
 - To operate a product (create boletos, list invoices), install that product's plugin instead
@@ -78,6 +78,7 @@ To report a vulnerability, see the [security policy](https://github.com/universo
 
 ## Other Kobana plugins
 
+- **[Get Started](https://github.com/universokobana/kobana-agent-marketplace/tree/main/plugins/kobana-start)** (`kobana-start`): Get to know Kobana, choose a product, see prices, open an account and subscribe.
 - **[Banking Gateway](https://github.com/universokobana/kobana-agent-marketplace/tree/main/plugins/kobana-banking)** (`kobana-banking`): Boletos, Pix, payments, transfers, bank statements and customers on 40+ Brazilian banks.
 - **[Automatic Billing](https://github.com/universokobana/kobana-agent-marketplace/tree/main/plugins/kobana-billing)** (`kobana-billing`): Customers, subscriptions, invoices, NFS-e and proposals.
 - **[Smart Finance](https://github.com/universokobana/kobana-agent-marketplace/tree/main/plugins/kobana-finance)** (`kobana-finance`): Accounts payable and receivable, entries, reconciliation and cash flow.

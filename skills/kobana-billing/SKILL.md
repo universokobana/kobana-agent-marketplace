@@ -45,7 +45,7 @@ These rules apply to every Kobana MCP server. They are shared by all Kobana plug
 
 ### How the servers behave
 
-- **Transport**: Streamable HTTP, stateless. The URL is the host root, with no path. The documentation servers of the `kobana-docs` plugin are the exception: public, read-only, no authentication, URL ending in `/mcp`.
+- **Transport**: Streamable HTTP, stateless. The URL is the host root, with no path. Two plugins are the exception and need no authentication: `kobana-docs` (read-only, URLs ending in `/mcp`) and `kobana-start` (get to know Kobana, open an account, subscribe).
 - **Authentication**: OAuth 2.1 with PKCE. The client opens Kobana's login page; there is no client secret. Clients without OAuth can send a personal token as `Authorization: Bearer <token>` (Kobana Account → Tokens and Access → My Personal Tokens → New Token, with the product's app and the MCP usage).
 - **Permissions**: The token limits access by resource and level (read or write). The dashboard permissions of the person who authorized limit the rest, and they are re-checked on every call.
 - **Read-only through OAuth outside Banking Gateway**: clients that register themselves over OAuth, such as Claude and ChatGPT, only get read tools on Automatic Billing, Smart Finance, Dunning, Magic Dashboard and Autonomous Inbox. If the user asks for a change there and no write tool is available, explain that writing needs a connection with a personal token. Do not look for workarounds.
@@ -75,6 +75,7 @@ Each Kobana product is a separate plugin with its own MCP server. When a request
 
 | Product | Plugin | MCP server | Claude Code install |
 |---|---|---|---|
+| Get Started (public server, no sign-in) | `kobana-start` | `https://mcp.kobana.com.br` | `/plugin install kobana-start@kobana-agent-marketplace` |
 | Banking Gateway | `kobana-banking` | `https://mcp.banking.kobana.com.br` | `/plugin install kobana-banking@kobana-agent-marketplace` |
 | Banking Gateway (sandbox) | `kobana-banking` | `https://mcp.banking.sandbox.kobana.com.br` | `/plugin install kobana-banking@kobana-agent-marketplace` |
 | Automatic Billing | `kobana-billing` | `https://mcp.billing.kobana.com.br` | `/plugin install kobana-billing@kobana-agent-marketplace` |

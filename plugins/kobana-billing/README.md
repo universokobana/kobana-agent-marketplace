@@ -73,6 +73,7 @@ To report a vulnerability, see the [security policy](https://github.com/universo
 
 ## Other Kobana plugins
 
+- **[Get Started](https://github.com/universokobana/kobana-agent-marketplace/tree/main/plugins/kobana-start)** (`kobana-start`): Get to know Kobana, choose a product, see prices, open an account and subscribe.
 - **[Banking Gateway](https://github.com/universokobana/kobana-agent-marketplace/tree/main/plugins/kobana-banking)** (`kobana-banking`): Boletos, Pix, payments, transfers, bank statements and customers on 40+ Brazilian banks.
 - **[Smart Finance](https://github.com/universokobana/kobana-agent-marketplace/tree/main/plugins/kobana-finance)** (`kobana-finance`): Accounts payable and receivable, entries, reconciliation and cash flow.
 - **[Dunning](https://github.com/universokobana/kobana-agent-marketplace/tree/main/plugins/kobana-dunning)** (`kobana-dunning`): Charges, dunning workflows, agreements and disputes.

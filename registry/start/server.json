@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "br.com.kobana/start",
+  "title": "Kobana",
+  "description": "Get to know Kobana, compare products and prices, open an account and subscribe. No sign-in.",
+  "version": "2.2.0",
+  "websiteUrl": "https://www.kobana.com.br/en/ai/mcp-servers",
+  "repository": {
+    "url": "https://github.com/universokobana/kobana-agent-marketplace",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.kobana.com.br"
+    }
+  ]
+}

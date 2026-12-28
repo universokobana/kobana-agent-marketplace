@@ -73,6 +73,7 @@ Para reportar una vulnerabilidad, consulta la [política de seguridad](https://g
 
 ## Otros plugins de Kobana
 
+- **[Empieza Aquí](https://github.com/universokobana/kobana-agent-marketplace/blob/main/plugins/kobana-start/README.es.md)** (`kobana-start`): Conoce Kobana, elige un producto, consulta precios, abre una cuenta y contrata.
 - **[Gateway Bancario](https://github.com/universokobana/kobana-agent-marketplace/blob/main/plugins/kobana-banking/README.es.md)** (`kobana-banking`): Boletos, Pix, pagos, transferencias, extractos y clientes en más de 40 bancos brasileños.
 - **[Financiero Inteligente](https://github.com/universokobana/kobana-agent-marketplace/blob/main/plugins/kobana-finance/README.es.md)** (`kobana-finance`): Cuentas por pagar y por cobrar, asientos, conciliación y flujo de caja.
 - **[Regla de Cobranza](https://github.com/universokobana/kobana-agent-marketplace/blob/main/plugins/kobana-dunning/README.es.md)** (`kobana-dunning`): Cobros, reglas de cobranza, acuerdos y disputas.

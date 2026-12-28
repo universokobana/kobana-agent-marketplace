@@ -31,7 +31,7 @@ const productsTable = [
   "|---|---|---|---|",
   ...plugins.flatMap((p) =>
     p.docsOnly
-      ? [`| ${p.product} (${p.servers.length} public servers, no sign-in) | \`${p.name}\` | \`${p.servers.map((s) => s.url).join("`, `")}\` | \`${installCommand(p)}\` |`]
+      ? [`| ${p.product} (${p.servers.length === 1 ? "public server" : `${p.servers.length} public servers`}, no sign-in) | \`${p.name}\` | \`${p.servers.map((s) => s.url).join("`, `")}\` | \`${installCommand(p)}\` |`]
       : p.servers.map((s) => `| ${p.product}${s.sandbox ? " (sandbox)" : ""} | \`${p.name}\` | \`${s.url}\` | \`${installCommand(p)}\` |`),
   ),
 ].join("\n");
@@ -207,7 +207,7 @@ for (const p of plugins) {
       longDescription: p.description,
       developerName: mkt.owner.name,
       category: shared.category,
-      capabilities: p.docsOnly ? ["Read"] : ["Read", "Write"],
+      capabilities: p.docsOnly && !p.writes ? ["Read"] : ["Read", "Write"],
       websiteURL: p.pages.en,
       supportURL: p.docs.base,
       privacyPolicyURL: shared.privacyPolicy,

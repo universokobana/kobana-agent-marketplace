@@ -74,6 +74,7 @@ To report a vulnerability, see the [security policy](https://github.com/universo
 
 ## Other Kobana plugins
 
+- **[Get Started](https://github.com/universokobana/kobana-agent-marketplace/tree/main/plugins/kobana-start)** (`kobana-start`): Get to know Kobana, choose a product, see prices, open an account and subscribe.
 - **[Automatic Billing](https://github.com/universokobana/kobana-agent-marketplace/tree/main/plugins/kobana-billing)** (`kobana-billing`): Customers, subscriptions, invoices, NFS-e and proposals.
 - **[Smart Finance](https://github.com/universokobana/kobana-agent-marketplace/tree/main/plugins/kobana-finance)** (`kobana-finance`): Accounts payable and receivable, entries, reconciliation and cash flow.
 - **[Dunning](https://github.com/universokobana/kobana-agent-marketplace/tree/main/plugins/kobana-dunning)** (`kobana-dunning`): Charges, dunning workflows, agreements and disputes.

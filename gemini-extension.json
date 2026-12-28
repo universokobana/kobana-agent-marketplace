@@ -4,6 +4,9 @@
   "description": "Official Kobana plugins for AI agents: one plugin per product, each with its remote MCP server and skills. Banking Gateway, Automatic Billing, Smart Finance, Dunning, Magic Dashboard and Autonomous Inbox.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
+    "kobana-start": {
+      "httpUrl": "https://mcp.kobana.com.br"
+    },
     "kobana-banking": {
       "httpUrl": "https://mcp.banking.kobana.com.br"
     },

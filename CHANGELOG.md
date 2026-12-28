@@ -6,6 +6,9 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Added
 
+- `kobana-start` plugin (`https://mcp.kobana.com.br`, public, no sign-in): get to know Kobana, choose a product, see prices, open an account, subscribe or ask for a proposal.
+- `writes` in `catalog.json`: a public plugin (`docsOnly`) that also creates something, so the Codex capabilities include `Write`.
+- The `kobana-docs` skill covers `search_openapi` and `get_operation`, available on the products with a REST API.
 - Codex manifests carry `supportURL`: the product's documentation site (`docs.<product>.kobana.com.br`).
 - `listing` in `catalog.json`: a display name and a subtitle in each language, both up to 30 characters, for plugin directories with that limit. `npm run check` enforces it, along with at most 3 example prompts of up to 128 characters and 25 keywords per plugin.
 

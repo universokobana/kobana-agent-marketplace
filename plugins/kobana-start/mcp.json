@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kobana-start": {
+      "type": "http",
+      "url": "https://mcp.kobana.com.br"
+    }
+  }
+}

@@ -30,7 +30,7 @@ O plugin oficial de **Documentação** da [Kobana](https://www.kobana.com.br). O
 
 **A documentação da Kobana dentro do seu agente de IA.** Cada produto e o Kobana CLI têm um servidor MCP público de documentação. O agente busca nas páginas publicadas e lê o conteúdo completo, em português, inglês ou espanhol, então as respostas saem da documentação atual.
 
-- Três ferramentas em cada servidor: `list_pages`, `search_docs` e `get_page`
+- Em cada servidor: `list_pages`, `search_docs` e `get_page`. Nos produtos com API REST, também `search_openapi` e `get_operation`
 - Público e somente leitura: sem login, sem token e sem acesso a nenhuma conta
 - Sempre atualizado: lê a documentação publicada
 - Para operar um produto (criar boletos, listar faturas), instale o plugin daquele produto
@@ -78,6 +78,7 @@ Para reportar uma vulnerabilidade, veja a [política de segurança](https://gith
 
 ## Outros plugins da Kobana
 
+- **[Comece Aqui](https://github.com/universokobana/kobana-agent-marketplace/blob/main/plugins/kobana-start/README.pt-BR.md)** (`kobana-start`): Conheça a Kobana, escolha um produto, veja preços, abra uma conta e contrate.
 - **[Gateway Bancário](https://github.com/universokobana/kobana-agent-marketplace/blob/main/plugins/kobana-banking/README.pt-BR.md)** (`kobana-banking`): Boletos, Pix, pagamentos, transferências, extrato e clientes em mais de 40 bancos.
 - **[Faturamento Automático](https://github.com/universokobana/kobana-agent-marketplace/blob/main/plugins/kobana-billing/README.pt-BR.md)** (`kobana-billing`): Clientes, assinaturas, faturas, notas fiscais e propostas.
 - **[Financeiro Inteligente](https://github.com/universokobana/kobana-agent-marketplace/blob/main/plugins/kobana-finance/README.pt-BR.md)** (`kobana-finance`): Contas a pagar e a receber, lançamentos, conciliação e fluxo de caixa.
