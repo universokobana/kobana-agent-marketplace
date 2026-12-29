@@ -61,6 +61,7 @@ Usa [`mcp-remote`](https://www.npmjs.com/package/mcp-remote) como puente. Se eje
 | Regla de Cobranza | `kobana-dunning` | `https://mcp.dunning.kobana.com.br` |
 | Dashboard Mágico | `kobana-dashboards` | `https://mcp.dashboards.kobana.com.br` |
 | Inbox Autónomo | `kobana-inbox` | `https://mcp.inbox.kobana.com.br` |
+| Kadu | `kadu` | `https://mcp.kadu.ia.br` |
 
 ## Próximos pasos
 

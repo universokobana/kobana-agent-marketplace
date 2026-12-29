@@ -45,6 +45,7 @@ Requer Node.js 18 ou superior.
 | Régua de Cobrança | `kobana-dunning` | `https://mcp.dunning.kobana.com.br` |
 | Dashboard Mágico | `kobana-dashboards` | `https://mcp.dashboards.kobana.com.br` |
 | Inbox Autônomo | `kobana-inbox` | `https://mcp.inbox.kobana.com.br` |
+| Kadu | `kadu` | `https://mcp.kadu.ia.br` |
 
 ## Próximos passos
 

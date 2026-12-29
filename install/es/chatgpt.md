@@ -17,6 +17,7 @@ Agrega cada producto Kobana como **app personalizada (conector)** en ChatGPT usa
 | Regla de Cobranza | `kobana-dunning` | `https://mcp.dunning.kobana.com.br` |
 | Dashboard Mágico | `kobana-dashboards` | `https://mcp.dashboards.kobana.com.br` |
 | Inbox Autónomo | `kobana-inbox` | `https://mcp.inbox.kobana.com.br` |
+| Kadu | `kadu` | `https://mcp.kadu.ia.br` |
 
 ## Pasos
 
@@ -34,7 +35,7 @@ Agrega cada producto Kobana como **app personalizada (conector)** en ChatGPT usa
 
 Repite para cada producto.
 
-**Solo lectura fuera del Gateway Bancario.** Fuera del Gateway Bancario, los clientes OAuth registrados dinámicamente, como ChatGPT, reciben acceso de solo lectura. Para crear o cambiar registros en los demás productos, usa un token personal en un cliente que lo acepte, como [Codex](codex.md).
+**Solo lectura fuera del Gateway Bancario y de Kadu.** Fuera del Gateway Bancario y de Kadu, los clientes OAuth registrados dinámicamente, como ChatGPT, reciben acceso de solo lectura. Para crear o cambiar registros en los demás productos, usa un token personal en un cliente que lo acepte, como [Codex](codex.md).
 
 ## Administradores de workspace (Business y Enterprise)
 

@@ -46,6 +46,7 @@ Keep **auto-approve** off for Kobana write tools.
 | Dunning | `kobana-dunning` | `https://mcp.dunning.kobana.com.br` |
 | Magic Dashboard | `kobana-dashboards` | `https://mcp.dashboards.kobana.com.br` |
 | Autonomous Inbox | `kobana-inbox` | `https://mcp.inbox.kobana.com.br` |
+| Kadu | `kadu` | `https://mcp.kadu.ia.br` |
 
 ## Next steps
 

@@ -2,9 +2,9 @@
 
 [🇺🇸 English](../en-US/README.md) · **🇧🇷 Português** · [🇪🇸 Español](../es/README.md)
 
-Cada produto Kobana tem um servidor MCP remoto. A maioria dos clientes se conecta só com a URL e um login na Kobana (OAuth). Os clientes marcados com **Plugin** também podem instalar plugins Kobana deste marketplace: um por produto (`kobana-banking`, `kobana-billing`, `kobana-finance`, `kobana-dunning`, `kobana-dashboards`, `kobana-inbox`), cada um com o seu servidor MCP e a sua skill. Instale só os produtos que você usa.
+Cada produto Kobana tem um servidor MCP remoto. A maioria dos clientes se conecta só com a URL e um login na Kobana (OAuth). Os clientes marcados com **Plugin** também podem instalar plugins Kobana deste marketplace: um por produto (`kobana-banking`, `kobana-billing`, `kobana-finance`, `kobana-dunning`, `kobana-dashboards`, `kobana-inbox`, `kadu`), cada um com o seu servidor MCP e a sua skill. Instale só os produtos que você usa.
 
-Fora do Gateway Bancário, clientes OAuth registrados dinamicamente (Claude, ChatGPT) recebem acesso somente leitura; para escrever, use um token pessoal.
+Fora do Gateway Bancário e do Kadu, clientes OAuth registrados dinamicamente (Claude, ChatGPT) recebem acesso somente leitura; para escrever, use um token pessoal.
 
 | Cliente | Tipo | Como | Autenticação | Guia |
 |---|---|---|---|---|
@@ -50,7 +50,8 @@ Fora do Gateway Bancário, clientes OAuth registrados dinamicamente (Claude, Cha
 | Régua de Cobrança | `kobana-dunning` | `https://mcp.dunning.kobana.com.br` |
 | Dashboard Mágico | `kobana-dashboards` | `https://mcp.dashboards.kobana.com.br` |
 | Inbox Autônomo | `kobana-inbox` | `https://mcp.inbox.kobana.com.br` |
+| Kadu | `kadu` | `https://mcp.kadu.ia.br` |
 
-Só o Gateway Bancário tem sandbox, com contas e tokens próprios. No Inbox Autônomo, se a sua conta tem mais de um workspace, escolha-o na conexão com o header `X-Workspace-Id`.
+Só o Gateway Bancário tem sandbox, com contas e tokens próprios. No Inbox Autônomo, se a sua conta tem mais de um workspace, escolha-o na conexão com o header `X-Workspace-Id`. No Kadu, você escolhe a organização ao autorizar.
 
 > Os menus dos clientes mudam com frequência. Se algum passo não bater com o que você vê, procure por **MCP**, **Conectores** (Connectors), **Ferramentas** (Tools) ou **Extensões** (Extensions) nas configurações do cliente e abra uma issue para atualizarmos o guia.

@@ -17,6 +17,7 @@ Agrega Kobana como **conector personalizado** en Claude. No necesitas instalar n
 | Regla de Cobranza | `kobana-dunning` | `https://mcp.dunning.kobana.com.br` |
 | Dashboard Mágico | `kobana-dashboards` | `https://mcp.dashboards.kobana.com.br` |
 | Inbox Autónomo | `kobana-inbox` | `https://mcp.inbox.kobana.com.br` |
+| Kadu | `kadu` | `https://mcp.kadu.ia.br` |
 
 Agrega un conector por cada producto que quieras usar.
 
@@ -30,7 +31,7 @@ Agrega un conector por cada producto que quieras usar.
 6. Elige la cuenta y los recursos, y autoriza.
 7. En un chat, abre el menú **Búsqueda y herramientas** (Search and tools) y asegúrate de que el conector de Kobana esté habilitado.
 
-**Solo lectura fuera del Gateway Bancario.** Fuera del Gateway Bancario, los clientes OAuth registrados dinámicamente, como Claude, reciben acceso de solo lectura. Para crear o cambiar registros en los demás productos, usa un token personal en un cliente que lo acepte, como [Claude Code](claude-code.md).
+**Solo lectura fuera del Gateway Bancario y de Kadu.** Fuera del Gateway Bancario y de Kadu, los clientes OAuth registrados dinámicamente, como Claude, reciben acceso de solo lectura. Para crear o cambiar registros en los demás productos, usa un token personal en un cliente que lo acepte, como [Claude Code](claude-code.md).
 
 Los conectores agregados en la web también están disponibles en las apps móviles de Claude.
 

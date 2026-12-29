@@ -17,6 +17,7 @@ Add Kobana as a **custom connector** in Claude. No installation needed: you past
 | Dunning | `kobana-dunning` | `https://mcp.dunning.kobana.com.br` |
 | Magic Dashboard | `kobana-dashboards` | `https://mcp.dashboards.kobana.com.br` |
 | Autonomous Inbox | `kobana-inbox` | `https://mcp.inbox.kobana.com.br` |
+| Kadu | `kadu` | `https://mcp.kadu.ia.br` |
 
 Add one connector per product you want to use.
 
@@ -30,7 +31,7 @@ Add one connector per product you want to use.
 6. Choose the account and the resources, then authorize.
 7. In a chat, open the **Search and tools** menu and make sure the Kobana connector is enabled.
 
-**Read-only outside Banking Gateway.** Outside the Banking Gateway, dynamically registered OAuth clients such as Claude get read-only access. To create or change records in the other products, use a personal token in a client that accepts one, such as [Claude Code](claude-code.md).
+**Read-only outside Banking Gateway and Kadu.** Outside Banking Gateway and Kadu, dynamically registered OAuth clients such as Claude get read-only access. To create or change records in the other products, use a personal token in a client that accepts one, such as [Claude Code](claude-code.md).
 
 Connectors added on the web are also available in the Claude mobile apps.
 

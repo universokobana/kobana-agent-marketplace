@@ -28,6 +28,7 @@ Then run **Chat: Open Customizations** from the Command Palette, open the **Brow
 | `kobana-dunning` | Dunning | `kobana-dunning` |
 | `kobana-dashboards` | Magic Dashboard | `kobana-dashboards` |
 | `kobana-inbox` | Autonomous Inbox | `kobana-inbox` |
+| `kadu` | Kadu | `kadu` |
 
 To recommend it to everyone working on a repository, add to `.github/copilot/settings.json` (VS Code also reads `.claude/settings.json`):
 
@@ -118,6 +119,7 @@ With a personal token, use an input so the token is not stored in plain text:
 | Dunning | `kobana-dunning` | `https://mcp.dunning.kobana.com.br` |
 | Magic Dashboard | `kobana-dashboards` | `https://mcp.dashboards.kobana.com.br` |
 | Autonomous Inbox | `kobana-inbox` | `https://mcp.inbox.kobana.com.br` |
+| Kadu | `kadu` | `https://mcp.kadu.ia.br` |
 
 Visual Studio, JetBrains, Eclipse and Xcode with GitHub Copilot use the same `servers` format in their own MCP settings.
 

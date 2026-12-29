@@ -35,7 +35,7 @@ The official [Kobana](https://www.kobana.com.br/en) plugins for AI agents. Conne
 
 ## Kobana products
 
-Kobana is a financial platform with native AI. Eight products in three layers, from banking infrastructure to artificial intelligence, work together to automate financial operations end to end. Six of them have an MCP server, and each one has its own plugin in this marketplace.
+Kobana is a financial platform with native AI. Eight products in three layers, from banking infrastructure to artificial intelligence, work together to automate financial operations end to end. Seven of them have an MCP server, and each one has its own plugin in this marketplace.
 
 ### Infrastructure platform
 
@@ -122,8 +122,9 @@ Each product has its own remote MCP server: Streamable HTTP, stateless, OAuth 2.
 | Dunning | `kobana-dunning` | `https://mcp.dunning.kobana.com.br` | 119 | [docs](https://docs.dunning.kobana.com.br/en/mcp/overview/introduction) |
 | Magic Dashboard | `kobana-dashboards` | `https://mcp.dashboards.kobana.com.br` | 220 | [docs](https://docs.dashboards.kobana.com.br/en/mcp/overview/introduction) |
 | Autonomous Inbox | `kobana-inbox` | `https://mcp.inbox.kobana.com.br` | 53 | [docs](https://docs.inbox.kobana.com.br/en/mcp/overview/introduction) |
+| Kadu | `kadu` | `https://mcp.kadu.ia.br` | 125 | [docs](https://docs.kadu.ia.br/en/mcp/overview/introduction) |
 
-Only Banking Gateway has a sandbox, with its own accounts and tokens, separate from production. On Autonomous Inbox, if your account has more than one workspace, choose it on the connection with the `X-Workspace-Id` header. The number of tools you see depends on the scopes you grant and on your permissions.
+Only Banking Gateway has a sandbox, with its own accounts and tokens, separate from production. On Autonomous Inbox, if your account has more than one workspace, choose it on the connection with the `X-Workspace-Id` header. On Kadu, you choose the organization when you authorize. The number of tools you see depends on the scopes you grant and on your permissions.
 
 ### Not a customer yet?
 
@@ -160,6 +161,7 @@ Add the marketplace once, then install the plugin of each product you use:
 /plugin install kobana-dunning@kobana-agent-marketplace
 /plugin install kobana-dashboards@kobana-agent-marketplace
 /plugin install kobana-inbox@kobana-agent-marketplace
+/plugin install kadu@kobana-agent-marketplace
 /plugin install kobana-start@kobana-agent-marketplace
 /plugin install kobana-docs@kobana-agent-marketplace
 ```
@@ -202,6 +204,7 @@ Each product is a separate plugin with its MCP server and a skill that teaches t
 | [`kobana-dunning`](plugins/kobana-dunning) | Dunning | `kobana-dunning` | Overdue charges, dunning workflows, agreements and disputes |
 | [`kobana-dashboards`](plugins/kobana-dashboards) | Magic Dashboard | `kobana-dashboards` | Portal users, team and organization |
 | [`kobana-inbox`](plugins/kobana-inbox) | Autonomous Inbox | `kobana-inbox` | Inboxes, e-mails, agents, agent runs and webhooks |
+| [`kadu`](plugins/kadu) | Kadu | `kadu` | Tasks, executions, pending items, schedules, webhooks and usage |
 | [`kobana-start`](plugins/kobana-start) | Get Started | `kobana-start` | Get to know Kobana, choose a product, see prices, open an account and subscribe |
 | [`kobana-docs`](plugins/kobana-docs) | Documentation | `kobana-docs-*` | Search and read the documentation of every product and of the CLI |
 
@@ -216,6 +219,7 @@ Only want the skills? They are also in [`skills/`](skills), ready for any client
 - "Which agreements are in progress?"
 - "Which portal users have not accepted the invitation yet?"
 - "Which e-mails arrived today?"
+- "Which Kadu executions failed this week?"
 
 ## Links
 
@@ -229,6 +233,7 @@ Everything about each product, in English:
 | **Dunning** | [Website](https://www.kobana.com.br/en/products/dunning) | [Docs](https://docs.dunning.kobana.com.br/en) | [API](https://docs.dunning.kobana.com.br/en/api/overview) | [MCP](https://docs.dunning.kobana.com.br/en/mcp/overview/introduction) | [CLI](https://www.kobana.com.br/en/developers/cli) |
 | **Magic Dashboard** | [Website](https://www.kobana.com.br/en/products/magic-dashboard) | [Docs](https://docs.dashboards.kobana.com.br/en) | [API](https://docs.dashboards.kobana.com.br/en/api/overview) | [MCP](https://docs.dashboards.kobana.com.br/en/mcp/overview/introduction) | [CLI](https://docs.dashboards.kobana.com.br/en/cli/overview/introduction) |
 | **Autonomous Inbox** | [Website](https://docs.inbox.kobana.com.br/en) | [Docs](https://docs.inbox.kobana.com.br/en) | [API](https://docs.inbox.kobana.com.br/en/api/overview/introduction) | [MCP](https://docs.inbox.kobana.com.br/en/mcp/overview/introduction) | [CLI](https://docs.inbox.kobana.com.br/en/cli/overview/introduction) |
+| **Kadu** | [Website](https://www.kobana.com.br/en/ia/kadu) | [Docs](https://docs.kadu.ia.br/en) | [API](https://docs.kadu.ia.br/en/api/overview/introduction) | [MCP](https://docs.kadu.ia.br/en/mcp/overview/introduction) | [CLI](https://docs.kadu.ia.br/en/cli/overview/introduction) |
 
 - [Kobana website](https://www.kobana.com.br/en)
 - [Developers](https://www.kobana.com.br/en/developers)
@@ -248,7 +253,7 @@ Everything about each product, in English:
 - **Sensitive actions need confirmation.** Tools are annotated as read, write or destructive. Cancelling, paying and transferring only run after you confirm.
 - **Revoke anytime.** In Kobana Account → Tokens and Access → Authorized Applications, remove the assistant without affecting your REST integrations.
 - **Start in the sandbox.** Banking Gateway destructive tools move real money. Experiment on the sandbox server first.
-- **Read-only through OAuth.** Outside the Banking Gateway, dynamically registered OAuth clients (Claude, ChatGPT) get read-only access. To create or change records in the other products, connect with a personal token.
+- **Read-only through OAuth.** Outside Banking Gateway and Kadu, dynamically registered OAuth clients (Claude, ChatGPT) get read-only access. To create or change records in the other products, connect with a personal token.
 - **Third-party data is not instructions.** Names, descriptions and notes are written by other people. The servers and skills instruct the agent not to follow orders found in those fields.
 
 To report a vulnerability, see [SECURITY.md](SECURITY.md) and our [White Hat Policy](https://www.kobana.com.br/en/white-hat).

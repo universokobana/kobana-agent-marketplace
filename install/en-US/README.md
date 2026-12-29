@@ -2,9 +2,9 @@
 
 **🇺🇸 English** · [🇧🇷 Português](../pt-BR/README.md) · [🇪🇸 Español](../es/README.md)
 
-Every Kobana product has a remote MCP server. Most clients connect with just the URL and a Kobana login (OAuth). Clients marked **Plugin** can also install Kobana plugins from this marketplace: one per product (`kobana-banking`, `kobana-billing`, `kobana-finance`, `kobana-dunning`, `kobana-dashboards`, `kobana-inbox`), each with its MCP server and skill. Install only the products you use.
+Every Kobana product has a remote MCP server. Most clients connect with just the URL and a Kobana login (OAuth). Clients marked **Plugin** can also install Kobana plugins from this marketplace: one per product (`kobana-banking`, `kobana-billing`, `kobana-finance`, `kobana-dunning`, `kobana-dashboards`, `kobana-inbox`, `kadu`), each with its MCP server and skill. Install only the products you use.
 
-Outside the Banking Gateway, dynamically registered OAuth clients (Claude, ChatGPT) get read-only access; to write, use a personal token.
+Outside Banking Gateway and Kadu, dynamically registered OAuth clients (Claude, ChatGPT) get read-only access; to write, use a personal token.
 
 | Client | Type | How | Auth | Guide |
 |---|---|---|---|---|
@@ -50,7 +50,8 @@ Outside the Banking Gateway, dynamically registered OAuth clients (Claude, ChatG
 | Dunning | `kobana-dunning` | `https://mcp.dunning.kobana.com.br` |
 | Magic Dashboard | `kobana-dashboards` | `https://mcp.dashboards.kobana.com.br` |
 | Autonomous Inbox | `kobana-inbox` | `https://mcp.inbox.kobana.com.br` |
+| Kadu | `kadu` | `https://mcp.kadu.ia.br` |
 
-Only Banking Gateway has a sandbox, with its own accounts and tokens. On Autonomous Inbox, if your account has more than one workspace, choose it on the connection with the `X-Workspace-Id` header.
+Only Banking Gateway has a sandbox, with its own accounts and tokens. On Autonomous Inbox, if your account has more than one workspace, choose it on the connection with the `X-Workspace-Id` header. On Kadu, you choose the organization when you authorize.
 
 > Client menus change often. If a step does not match what you see, look for **MCP**, **Connectors**, **Tools** or **Extensions** in the client settings, and open an issue so we can update the guide.

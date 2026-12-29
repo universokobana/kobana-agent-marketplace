@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kadu": {
+      "type": "http",
+      "url": "https://mcp.kadu.ia.br"
+    }
+  }
+}

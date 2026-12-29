@@ -1,7 +1,7 @@
 {
   "name": "kobana",
   "version": "2.3.0",
-  "description": "Official Kobana plugins for AI agents: one plugin per product, each with its remote MCP server and skills. Banking Gateway, Automatic Billing, Smart Finance, Dunning, Magic Dashboard and Autonomous Inbox.",
+  "description": "Official Kobana plugins for AI agents: one plugin per product, each with its remote MCP server and skills. Banking Gateway, Automatic Billing, Smart Finance, Dunning, Magic Dashboard, Autonomous Inbox and Kadu.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "kobana-start": {
@@ -27,6 +27,9 @@
     },
     "kobana-inbox": {
       "httpUrl": "https://mcp.inbox.kobana.com.br"
+    },
+    "kadu": {
+      "httpUrl": "https://mcp.kadu.ia.br"
     },
     "kobana-docs-banking": {
       "httpUrl": "https://docs.banking.kobana.com.br/mcp"

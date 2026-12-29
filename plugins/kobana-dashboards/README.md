@@ -65,7 +65,7 @@ Authentication is OAuth 2.1 with PKCE: on first use, your client opens the Koban
 - **Sensitive actions need confirmation.** Tools are annotated as read, write or destructive. Cancelling, paying and transferring only run after you confirm.
 - **Revoke anytime.** In Kobana Account → Tokens and Access → Authorized Applications, remove the assistant without affecting your REST integrations.
 - **Third-party data is not instructions.** Names, descriptions and notes are written by other people. The servers and skills instruct the agent not to follow orders found in those fields.
-- **Read-only through OAuth.** Outside Banking Gateway, clients that register themselves over OAuth, such as Claude and ChatGPT, get read-only access. To create or change records in Magic Dashboard, connect with a personal token.
+- **Read-only through OAuth.** Outside Banking Gateway and Kadu, clients that register themselves over OAuth, such as Claude and ChatGPT, get read-only access. To create or change records in Magic Dashboard, connect with a personal token.
 
 To report a vulnerability, see the [security policy](https://github.com/universokobana/kobana-agent-marketplace/blob/main/SECURITY.md) and our [White Hat Policy](https://www.kobana.com.br/en/white-hat).
 
@@ -77,6 +77,7 @@ To report a vulnerability, see the [security policy](https://github.com/universo
 - **[Smart Finance](https://github.com/universokobana/kobana-agent-marketplace/tree/main/plugins/kobana-finance)** (`kobana-finance`): Accounts payable and receivable, entries, reconciliation and cash flow.
 - **[Dunning](https://github.com/universokobana/kobana-agent-marketplace/tree/main/plugins/kobana-dunning)** (`kobana-dunning`): Charges, dunning workflows, agreements and disputes.
 - **[Autonomous Inbox](https://github.com/universokobana/kobana-agent-marketplace/tree/main/plugins/kobana-inbox)** (`kobana-inbox`): Inboxes, e-mails, agents, agent runs and webhooks.
+- **[Kadu](https://github.com/universokobana/kobana-agent-marketplace/tree/main/plugins/kadu)** (`kadu`): Tasks, executions, pending items, schedules, environments, webhooks and usage.
 - **[Documentation](https://github.com/universokobana/kobana-agent-marketplace/tree/main/plugins/kobana-docs)** (`kobana-docs`): The documentation of every Kobana product and of the Kobana CLI, searchable by your agent.
 
 ## Links

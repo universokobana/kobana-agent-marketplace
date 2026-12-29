@@ -6,7 +6,7 @@
     "email": "contato@kobana.com.br"
   },
   "metadata": {
-    "description": "Kobana Agent Marketplace. Official Kobana plugins for AI agents: one plugin per product, each with its remote MCP server and skills. Banking Gateway, Automatic Billing, Smart Finance, Dunning, Magic Dashboard and Autonomous Inbox.",
+    "description": "Kobana Agent Marketplace. Official Kobana plugins for AI agents: one plugin per product, each with its remote MCP server and skills. Banking Gateway, Automatic Billing, Smart Finance, Dunning, Magic Dashboard, Autonomous Inbox and Kadu.",
     "version": "2.3.0"
   },
   "plugins": [
@@ -205,6 +205,34 @@
         "ai-agents",
         "automation",
         "webhooks"
+      ],
+      "category": "finance"
+    },
+    {
+      "name": "kadu",
+      "displayName": "Kobana - Kadu",
+      "source": "./plugins/kadu",
+      "description": "Kadu, Kobana's AI agent for finance, from your own AI agent: tasks, executions, pending items, schedules, environments, webhooks, usage and cost.",
+      "version": "2.3.0",
+      "author": {
+        "name": "Kobana",
+        "email": "contato@kobana.com.br",
+        "url": "https://www.kobana.com.br/en"
+      },
+      "homepage": "https://www.kobana.com.br/en/ia/kadu",
+      "repository": "https://github.com/universokobana/kobana-agent-marketplace",
+      "license": "MIT",
+      "keywords": [
+        "kobana",
+        "mcp",
+        "finance",
+        "fintech",
+        "brazil",
+        "kadu",
+        "ai-agent",
+        "automation",
+        "tasks",
+        "executions"
       ],
       "category": "finance"
     },

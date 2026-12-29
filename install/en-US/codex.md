@@ -18,6 +18,7 @@ This repository ships a Codex marketplace at `.agents/plugins/marketplace.json` 
 | `kobana-dunning` | Dunning | `kobana-dunning` |
 | `kobana-dashboards` | Magic Dashboard | `kobana-dashboards` |
 | `kobana-inbox` | Autonomous Inbox | `kobana-inbox` |
+| `kadu` | Kadu | `kadu` |
 
 ```bash
 codex plugin marketplace add universokobana/kobana-agent-marketplace
@@ -65,6 +66,7 @@ Codex reads Agent Skills from `~/.agents/skills/` (personal) and `.agents/skills
 | Dunning | `kobana-dunning` | `https://mcp.dunning.kobana.com.br` |
 | Magic Dashboard | `kobana-dashboards` | `https://mcp.dashboards.kobana.com.br` |
 | Autonomous Inbox | `kobana-inbox` | `https://mcp.inbox.kobana.com.br` |
+| Kadu | `kadu` | `https://mcp.kadu.ia.br` |
 
 ## Next steps
 

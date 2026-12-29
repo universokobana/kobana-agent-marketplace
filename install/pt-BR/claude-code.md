@@ -16,6 +16,7 @@ Instale os **plugins Kobana** deste marketplace, um por produto. Cada plugin con
 | `kobana-dunning` | Régua de Cobrança | `kobana-dunning` |
 | `kobana-dashboards` | Dashboard Mágico | `kobana-dashboards` |
 | `kobana-inbox` | Inbox Autônomo | `kobana-inbox` |
+| `kadu` | Kadu | `kadu` |
 
 Em uma sessão do Claude Code, adicione o marketplace uma vez e instale os produtos que você usa:
 
@@ -27,6 +28,7 @@ Em uma sessão do Claude Code, adicione o marketplace uma vez e instale os produ
 /plugin install kobana-dunning@kobana-agent-marketplace
 /plugin install kobana-dashboards@kobana-agent-marketplace
 /plugin install kobana-inbox@kobana-agent-marketplace
+/plugin install kadu@kobana-agent-marketplace
 ```
 
 Ou pelo terminal:
@@ -96,6 +98,7 @@ claude mcp add --transport http kobana-banking https://mcp.banking.kobana.com.br
 | Régua de Cobrança | `kobana-dunning` | `https://mcp.dunning.kobana.com.br` |
 | Dashboard Mágico | `kobana-dashboards` | `https://mcp.dashboards.kobana.com.br` |
 | Inbox Autônomo | `kobana-inbox` | `https://mcp.inbox.kobana.com.br` |
+| Kadu | `kadu` | `https://mcp.kadu.ia.br` |
 
 ## Atualize ou remova
 

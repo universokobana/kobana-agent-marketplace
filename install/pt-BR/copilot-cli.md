@@ -18,6 +18,7 @@ Em uma sessão do Copilot CLI, adicione o marketplace uma vez e instale os produ
 /plugin install kobana-dunning@kobana-agent-marketplace
 /plugin install kobana-dashboards@kobana-agent-marketplace
 /plugin install kobana-inbox@kobana-agent-marketplace
+/plugin install kadu@kobana-agent-marketplace
 ```
 
 ## Adicione os servidores manualmente
@@ -62,6 +63,7 @@ Para o Copilot coding agent, adicione os servidores em **Repository → Settings
 | Régua de Cobrança | `kobana-dunning` | `https://mcp.dunning.kobana.com.br` |
 | Dashboard Mágico | `kobana-dashboards` | `https://mcp.dashboards.kobana.com.br` |
 | Inbox Autônomo | `kobana-inbox` | `https://mcp.inbox.kobana.com.br` |
+| Kadu | `kadu` | `https://mcp.kadu.ia.br` |
 
 ## Próximos passos
 

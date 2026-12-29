@@ -26,6 +26,7 @@ body:
         - Dunning
         - Magic Dashboard
         - Autonomous Inbox
+        - Kadu
         - Not product specific
   - type: textarea
     id: what-happened

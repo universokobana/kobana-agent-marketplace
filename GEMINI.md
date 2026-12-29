@@ -11,6 +11,7 @@ This extension connects you to every Kobana MCP server. Product workflows are in
 - `skills/kobana-dunning/SKILL.md` (Dunning)
 - `skills/kobana-dashboards/SKILL.md` (Magic Dashboard)
 - `skills/kobana-inbox/SKILL.md` (Autonomous Inbox)
+- `skills/kadu/SKILL.md` (Kadu)
 - `skills/kobana-docs/SKILL.md` (Documentation)
 
 ## Kobana essentials
@@ -22,10 +23,10 @@ These rules apply to every Kobana MCP server. They are shared by all Kobana plug
 - **Transport**: Streamable HTTP, stateless. The URL is the host root, with no path. Two plugins are the exception and need no authentication: `kobana-docs` (read-only, URLs ending in `/mcp`) and `kobana-start` (get to know Kobana, open an account, subscribe).
 - **Authentication**: OAuth 2.1 with PKCE. The client opens Kobana's login page; there is no client secret. Clients without OAuth can send a personal token as `Authorization: Bearer <token>` (Kobana Account → Tokens and Access → My Personal Tokens → New Token, with the product's app and the MCP usage).
 - **Permissions**: The token limits access by resource and level (read or write). The dashboard permissions of the person who authorized limit the rest, and they are re-checked on every call.
-- **Read-only through OAuth outside Banking Gateway**: clients that register themselves over OAuth, such as Claude and ChatGPT, only get read tools on Automatic Billing, Smart Finance, Dunning, Magic Dashboard and Autonomous Inbox. If the user asks for a change there and no write tool is available, explain that writing needs a connection with a personal token. Do not look for workarounds.
+- **Read-only through OAuth outside Banking Gateway and Kadu**: clients that register themselves over OAuth, such as Claude and ChatGPT, only get read tools on Automatic Billing, Smart Finance, Dunning, Magic Dashboard and Autonomous Inbox. If the user asks for a change there and no write tool is available, explain that writing needs a connection with a personal token. Do not look for workarounds.
 - **Fewer tools than expected is not an error.** It means the token scope or the user's permissions do not include them. Tell the user which permission is missing instead of retrying.
 - **Same rules as the REST API**: account enabled, active subscription, product in the plan and IP allow list. Surface these errors in plain language.
-- **Account and workspace**: Banking Gateway acts on the token's account; to act on a sub-account, the client sends the `X-Account-Uid` header. Smart Finance, Dunning and Magic Dashboard take a `workspace_id` on each call. Autonomous Inbox takes its workspace from the connection's `X-Workspace-Id` header.
+- **Account and workspace**: Banking Gateway acts on the token's account; to act on a sub-account, the client sends the `X-Account-Uid` header. Smart Finance, Dunning and Magic Dashboard take a `workspace_id` on each call. Autonomous Inbox takes its workspace from the connection's `X-Workspace-Id` header. Kadu acts on the organization chosen when the user authorized.
 
 ### Safety rules
 
@@ -57,6 +58,7 @@ Each Kobana product is a separate plugin with its own MCP server. When a request
 | Dunning | `kobana-dunning` | `https://mcp.dunning.kobana.com.br` | `/plugin install kobana-dunning@kobana-agent-marketplace` |
 | Magic Dashboard | `kobana-dashboards` | `https://mcp.dashboards.kobana.com.br` | `/plugin install kobana-dashboards@kobana-agent-marketplace` |
 | Autonomous Inbox | `kobana-inbox` | `https://mcp.inbox.kobana.com.br` | `/plugin install kobana-inbox@kobana-agent-marketplace` |
+| Kadu | `kadu` | `https://mcp.kadu.ia.br` | `/plugin install kadu@kobana-agent-marketplace` |
 | Documentation (9 public servers, no sign-in) | `kobana-docs` | `https://docs.banking.kobana.com.br/mcp`, `https://docs.billing.kobana.com.br/mcp`, `https://docs.finance.kobana.com.br/mcp`, `https://docs.dunning.kobana.com.br/mcp`, `https://docs.dashboards.kobana.com.br/mcp`, `https://docs.inbox.kobana.com.br/mcp`, `https://docs.hub.kobana.com.br/mcp`, `https://docs.kadu.ia.br/mcp`, `https://cli.kobana.com.br/mcp` | `/plugin install kobana-docs@kobana-agent-marketplace` |
 
 Setup guides for every client: https://github.com/universokobana/kobana-agent-marketplace/blob/main/install/en-US/README.md

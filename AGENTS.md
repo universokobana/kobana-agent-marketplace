@@ -4,7 +4,7 @@ Guidance for AI coding agents working on this repository.
 
 ## What this is
 
-The Kobana Agent Marketplace: one plugin per Kobana product (`plugins/kobana-*`), each packaging the product's remote MCP server and Agent Skill for every AI client, plus install guides per client.
+The Kobana Agent Marketplace: one plugin per Kobana product (`plugins/kobana-*` and `plugins/kadu`), each packaging the product's remote MCP server and Agent Skill for every AI client, plus install guides per client.
 
 ## Publishing
 

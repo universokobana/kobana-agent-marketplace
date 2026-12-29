@@ -89,6 +89,18 @@
       "category": "Finance"
     },
     {
+      "name": "kadu",
+      "source": {
+        "source": "local",
+        "path": "./plugins/kadu"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Finance"
+    },
+    {
       "name": "kobana-docs",
       "source": {
         "source": "local",

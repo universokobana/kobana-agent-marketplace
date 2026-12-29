@@ -17,6 +17,7 @@ Add each Kobana product as a **custom app (connector)** in ChatGPT using its MCP
 | Dunning | `kobana-dunning` | `https://mcp.dunning.kobana.com.br` |
 | Magic Dashboard | `kobana-dashboards` | `https://mcp.dashboards.kobana.com.br` |
 | Autonomous Inbox | `kobana-inbox` | `https://mcp.inbox.kobana.com.br` |
+| Kadu | `kadu` | `https://mcp.kadu.ia.br` |
 
 ## Steps
 
@@ -34,7 +35,7 @@ Add each Kobana product as a **custom app (connector)** in ChatGPT using its MCP
 
 Repeat for each product.
 
-**Read-only outside Banking Gateway.** Outside the Banking Gateway, dynamically registered OAuth clients such as ChatGPT get read-only access. To create or change records in the other products, use a personal token in a client that accepts one, such as [Codex](codex.md).
+**Read-only outside Banking Gateway and Kadu.** Outside Banking Gateway and Kadu, dynamically registered OAuth clients such as ChatGPT get read-only access. To create or change records in the other products, use a personal token in a client that accepts one, such as [Codex](codex.md).
 
 ## Workspace admins (Business and Enterprise)
 

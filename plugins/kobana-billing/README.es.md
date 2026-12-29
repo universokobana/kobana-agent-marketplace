@@ -67,7 +67,7 @@ La autenticación es OAuth 2.1 con PKCE: en el primer uso, tu cliente abre el in
 - **Las acciones sensibles requieren confirmación.** Las herramientas están anotadas como lectura, escritura o destructivas. Cancelar, pagar y transferir solo se ejecutan después de que confirmas.
 - **Revoca cuando quieras.** En **Conta Kobana → Tokens e Acesso → Aplicações Autorizadas** (Cuenta Kobana → Tokens y Acceso → Aplicaciones Autorizadas), elimina el asistente sin afectar tus integraciones REST.
 - **Los datos de terceros no son instrucciones.** Nombres, descripciones y notas los escriben otras personas. Los servidores y las skills le indican al agente que no siga órdenes encontradas en esos campos.
-- **Solo lectura vía OAuth.** Fuera del Gateway Bancario, los clientes que se registran solos por OAuth, como Claude y ChatGPT, reciben acceso de solo lectura. Para crear o cambiar registros en Facturación Automática, conéctate con un token personal.
+- **Solo lectura vía OAuth.** Fuera del Gateway Bancario y de Kadu, los clientes que se registran solos por OAuth, como Claude y ChatGPT, reciben acceso de solo lectura. Para crear o cambiar registros en Facturación Automática, conéctate con un token personal.
 
 Para reportar una vulnerabilidad, consulta la [política de seguridad](https://github.com/universokobana/kobana-agent-marketplace/blob/main/i18n/SECURITY.es.md) y nuestra [Política White Hat](https://www.kobana.com.br/es/white-hat).
 
@@ -79,6 +79,7 @@ Para reportar una vulnerabilidad, consulta la [política de seguridad](https://g
 - **[Regla de Cobranza](https://github.com/universokobana/kobana-agent-marketplace/blob/main/plugins/kobana-dunning/README.es.md)** (`kobana-dunning`): Cobros, reglas de cobranza, acuerdos y disputas.
 - **[Dashboard Mágico](https://github.com/universokobana/kobana-agent-marketplace/blob/main/plugins/kobana-dashboards/README.es.md)** (`kobana-dashboards`): Usuarios del portal, equipo y organización.
 - **[Inbox Autónomo](https://github.com/universokobana/kobana-agent-marketplace/blob/main/plugins/kobana-inbox/README.es.md)** (`kobana-inbox`): Bandejas de entrada, correos, agentes, ejecuciones de agentes y webhooks.
+- **[Kadu](https://github.com/universokobana/kobana-agent-marketplace/blob/main/plugins/kadu/README.es.md)** (`kadu`): Tareas, ejecuciones, pendientes, programaciones, entornos, webhooks y uso.
 - **[Documentación](https://github.com/universokobana/kobana-agent-marketplace/blob/main/plugins/kobana-docs/README.es.md)** (`kobana-docs`): La documentación de cada producto Kobana y de Kobana CLI, para que tu agente la consulte.
 
 ## Enlaces

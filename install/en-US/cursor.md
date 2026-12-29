@@ -18,6 +18,7 @@ This repository ships a Cursor marketplace at `.cursor-plugin/marketplace.json` 
 | `kobana-dunning` | Dunning | `kobana-dunning` |
 | `kobana-dashboards` | Magic Dashboard | `kobana-dashboards` |
 | `kobana-inbox` | Autonomous Inbox | `kobana-inbox` |
+| `kadu` | Kadu | `kadu` |
 
 Add the repository as a plugin source in **Cursor Settings → Plugins** and install the products you use, or install them from the Cursor Marketplace once they are listed.
 
@@ -32,6 +33,7 @@ Open a link in a browser with Cursor installed:
 - [Dunning](cursor://anysphere.cursor-deeplink/mcp/install?name=kobana-dunning&config=eyJ1cmwiOiAiaHR0cHM6Ly9tY3AuZHVubmluZy5rb2JhbmEuY29tLmJyIn0=)
 - [Magic Dashboard](cursor://anysphere.cursor-deeplink/mcp/install?name=kobana-dashboards&config=eyJ1cmwiOiAiaHR0cHM6Ly9tY3AuZGFzaGJvYXJkcy5rb2JhbmEuY29tLmJyIn0=)
 - [Autonomous Inbox](cursor://anysphere.cursor-deeplink/mcp/install?name=kobana-inbox&config=eyJ1cmwiOiAiaHR0cHM6Ly9tY3AuaW5ib3gua29iYW5hLmNvbS5iciJ9)
+- [Kadu](cursor://anysphere.cursor-deeplink/mcp/install?name=kadu&config=eyJ1cmwiOiAiaHR0cHM6Ly9tY3Aua2FkdS5pYS5iciJ9)
 
 ## Add servers manually
 
@@ -60,6 +62,9 @@ Create `~/.cursor/mcp.json` (all projects) or `.cursor/mcp.json` (this project):
     },
     "kobana-inbox": {
       "url": "https://mcp.inbox.kobana.com.br"
+    },
+    "kadu": {
+      "url": "https://mcp.kadu.ia.br"
     }
   }
 }
@@ -95,6 +100,7 @@ MCP tools are used by Cursor's **Agent** mode.
 | Dunning | `kobana-dunning` | `https://mcp.dunning.kobana.com.br` |
 | Magic Dashboard | `kobana-dashboards` | `https://mcp.dashboards.kobana.com.br` |
 | Autonomous Inbox | `kobana-inbox` | `https://mcp.inbox.kobana.com.br` |
+| Kadu | `kadu` | `https://mcp.kadu.ia.br` |
 
 ## Next steps
 

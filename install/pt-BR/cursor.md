@@ -18,6 +18,7 @@ Este repositório traz um marketplace do Cursor em `.cursor-plugin/marketplace.j
 | `kobana-dunning` | Régua de Cobrança | `kobana-dunning` |
 | `kobana-dashboards` | Dashboard Mágico | `kobana-dashboards` |
 | `kobana-inbox` | Inbox Autônomo | `kobana-inbox` |
+| `kadu` | Kadu | `kadu` |
 
 Adicione o repositório como fonte de plugins em **Cursor Settings → Plugins** e instale os produtos que você usa, ou instale-os pelo Cursor Marketplace quando estiverem listados.
 
@@ -32,6 +33,7 @@ Abra um link em um navegador com o Cursor instalado:
 - [Régua de Cobrança](cursor://anysphere.cursor-deeplink/mcp/install?name=kobana-dunning&config=eyJ1cmwiOiAiaHR0cHM6Ly9tY3AuZHVubmluZy5rb2JhbmEuY29tLmJyIn0=)
 - [Dashboard Mágico](cursor://anysphere.cursor-deeplink/mcp/install?name=kobana-dashboards&config=eyJ1cmwiOiAiaHR0cHM6Ly9tY3AuZGFzaGJvYXJkcy5rb2JhbmEuY29tLmJyIn0=)
 - [Inbox Autônomo](cursor://anysphere.cursor-deeplink/mcp/install?name=kobana-inbox&config=eyJ1cmwiOiAiaHR0cHM6Ly9tY3AuaW5ib3gua29iYW5hLmNvbS5iciJ9)
+- [Kadu](cursor://anysphere.cursor-deeplink/mcp/install?name=kadu&config=eyJ1cmwiOiAiaHR0cHM6Ly9tY3Aua2FkdS5pYS5iciJ9)
 
 ## Adicione os servidores manualmente
 
@@ -60,6 +62,9 @@ Crie o `~/.cursor/mcp.json` (todos os projetos) ou o `.cursor/mcp.json` (este pr
     },
     "kobana-inbox": {
       "url": "https://mcp.inbox.kobana.com.br"
+    },
+    "kadu": {
+      "url": "https://mcp.kadu.ia.br"
     }
   }
 }
@@ -95,6 +100,7 @@ As ferramentas MCP são usadas pelo modo **Agent** do Cursor.
 | Régua de Cobrança | `kobana-dunning` | `https://mcp.dunning.kobana.com.br` |
 | Dashboard Mágico | `kobana-dashboards` | `https://mcp.dashboards.kobana.com.br` |
 | Inbox Autônomo | `kobana-inbox` | `https://mcp.inbox.kobana.com.br` |
+| Kadu | `kadu` | `https://mcp.kadu.ia.br` |
 
 ## Próximos passos
 

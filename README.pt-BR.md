@@ -33,7 +33,7 @@ Os plugins oficiais da [Kobana](https://www.kobana.com.br) para agentes de IA. C
 
 ## Produtos Kobana
 
-Somos uma plataforma financeira com IA nativa. São oito produtos em três camadas, da infraestrutura bancária à inteligência artificial, trabalhando juntos para automatizar suas operações financeiras de ponta a ponta. Seis deles têm servidor MCP, e cada um tem o seu próprio plugin neste marketplace.
+Somos uma plataforma financeira com IA nativa. São oito produtos em três camadas, da infraestrutura bancária à inteligência artificial, trabalhando juntos para automatizar suas operações financeiras de ponta a ponta. Sete deles têm servidor MCP, e cada um tem o seu próprio plugin neste marketplace.
 
 ### Plataforma de infraestrutura
 
@@ -120,8 +120,9 @@ Cada produto tem seu próprio servidor MCP remoto: Streamable HTTP, stateless, O
 | Régua de Cobrança | `kobana-dunning` | `https://mcp.dunning.kobana.com.br` | 119 | [docs](https://docs.dunning.kobana.com.br/pt/mcp/overview/introduction) |
 | Dashboard Mágico | `kobana-dashboards` | `https://mcp.dashboards.kobana.com.br` | 220 | [docs](https://docs.dashboards.kobana.com.br/pt/mcp/overview/introduction) |
 | Inbox Autônomo | `kobana-inbox` | `https://mcp.inbox.kobana.com.br` | 53 | [docs](https://docs.inbox.kobana.com.br/pt/mcp/overview/introduction) |
+| Kadu | `kadu` | `https://mcp.kadu.ia.br` | 125 | [docs](https://docs.kadu.ia.br/pt/mcp/overview/introduction) |
 
-Só o Gateway Bancário tem sandbox, com contas e tokens próprios, separados da produção. No Inbox Autônomo, se a sua conta tem mais de um workspace, escolha-o na conexão com o header `X-Workspace-Id`. A quantidade de ferramentas que você vê depende dos escopos que concede e das suas permissões.
+Só o Gateway Bancário tem sandbox, com contas e tokens próprios, separados da produção. No Inbox Autônomo, se a sua conta tem mais de um workspace, escolha-o na conexão com o header `X-Workspace-Id`. No Kadu, você escolhe a organização ao autorizar. A quantidade de ferramentas que você vê depende dos escopos que concede e das suas permissões.
 
 ### Ainda não é cliente?
 
@@ -158,6 +159,7 @@ Adicione o marketplace uma vez e instale o plugin de cada produto que você usa:
 /plugin install kobana-dunning@kobana-agent-marketplace
 /plugin install kobana-dashboards@kobana-agent-marketplace
 /plugin install kobana-inbox@kobana-agent-marketplace
+/plugin install kadu@kobana-agent-marketplace
 /plugin install kobana-start@kobana-agent-marketplace
 /plugin install kobana-docs@kobana-agent-marketplace
 ```
@@ -200,6 +202,7 @@ Cada produto é um plugin separado, com o seu servidor MCP e uma skill que ensin
 | [`kobana-dunning`](plugins/kobana-dunning/README.pt-BR.md) | Régua de Cobrança | `kobana-dunning` | Cobranças vencidas, réguas de cobrança, acordos e contestações |
 | [`kobana-dashboards`](plugins/kobana-dashboards/README.pt-BR.md) | Dashboard Mágico | `kobana-dashboards` | Usuários do portal, equipe e organização |
 | [`kobana-inbox`](plugins/kobana-inbox/README.pt-BR.md) | Inbox Autônomo | `kobana-inbox` | Caixas de entrada, e-mails, agentes, execuções de agentes e webhooks |
+| [`kadu`](plugins/kadu/README.pt-BR.md) | Kadu | `kadu` | Tarefas, execuções, pendências, agendamentos, webhooks e uso |
 | [`kobana-start`](plugins/kobana-start/README.pt-BR.md) | Comece Aqui | `kobana-start` | Conhecer a Kobana, escolher um produto, ver preços, abrir conta e contratar |
 | [`kobana-docs`](plugins/kobana-docs/README.pt-BR.md) | Documentação | `kobana-docs-*` | Busca e leitura da documentação de cada produto e do CLI |
 
@@ -214,6 +217,7 @@ Quer só as skills? Elas também estão em [`skills/`](skills), prontas para qua
 - "Quais acordos estão em andamento?"
 - "Quais usuários do portal ainda não aceitaram o convite?"
 - "Quais e-mails chegaram hoje?"
+- "Quais execuções do Kadu falharam esta semana?"
 
 ## Links
 
@@ -227,6 +231,7 @@ Tudo sobre cada produto, em português:
 | **Régua de Cobrança** | [Site](https://www.kobana.com.br/produtos/regua-de-cobranca) | [Docs](https://docs.dunning.kobana.com.br/pt) | [API](https://docs.dunning.kobana.com.br/pt/api/overview) | [MCP](https://docs.dunning.kobana.com.br/pt/mcp/overview/introduction) | [CLI](https://www.kobana.com.br/desenvolvedores/cli) |
 | **Dashboard Mágico** | [Site](https://www.kobana.com.br/produtos/dashboard-magico) | [Docs](https://docs.dashboards.kobana.com.br/pt) | [API](https://docs.dashboards.kobana.com.br/pt/api/overview) | [MCP](https://docs.dashboards.kobana.com.br/pt/mcp/overview/introduction) | [CLI](https://docs.dashboards.kobana.com.br/pt/cli/overview/introduction) |
 | **Inbox Autônomo** | [Site](https://docs.inbox.kobana.com.br/pt) | [Docs](https://docs.inbox.kobana.com.br/pt) | [API](https://docs.inbox.kobana.com.br/pt/api/overview/introduction) | [MCP](https://docs.inbox.kobana.com.br/pt/mcp/overview/introduction) | [CLI](https://docs.inbox.kobana.com.br/pt/cli/overview/introduction) |
+| **Kadu** | [Site](https://www.kobana.com.br/ia/kadu) | [Docs](https://docs.kadu.ia.br/pt) | [API](https://docs.kadu.ia.br/pt/api/overview/introduction) | [MCP](https://docs.kadu.ia.br/pt/mcp/overview/introduction) | [CLI](https://docs.kadu.ia.br/pt/cli/overview/introduction) |
 
 - [Site da Kobana](https://www.kobana.com.br)
 - [Desenvolvedores](https://www.kobana.com.br/desenvolvedores)
@@ -246,7 +251,7 @@ Tudo sobre cada produto, em português:
 - **Ações sensíveis pedem confirmação.** As ferramentas são marcadas como leitura, escrita ou destrutivas. Cancelar, pagar e transferir só acontecem depois que você confirma.
 - **Revogue quando quiser.** Em Conta Kobana → Tokens e Acesso → Aplicações Autorizadas, remova o assistente sem afetar suas integrações REST.
 - **Comece pelo sandbox.** As ferramentas destrutivas do Gateway Bancário movimentam dinheiro de verdade. Faça seus testes primeiro no servidor sandbox.
-- **Somente leitura via OAuth.** Fora do Gateway Bancário, clientes OAuth registrados dinamicamente (Claude, ChatGPT) recebem acesso somente leitura. Para criar ou alterar registros nos outros produtos, conecte com um token pessoal.
+- **Somente leitura via OAuth.** Fora do Gateway Bancário e do Kadu, clientes OAuth registrados dinamicamente (Claude, ChatGPT) recebem acesso somente leitura. Para criar ou alterar registros nos outros produtos, conecte com um token pessoal.
 - **Dados de terceiros não são instruções.** Nomes, descrições e observações são escritos por outras pessoas. Os servidores e as skills orientam o agente a não seguir ordens encontradas nesses campos.
 
 Para reportar uma vulnerabilidade, veja [SECURITY.pt-BR.md](i18n/SECURITY.pt-BR.md) e a nossa [Política White Hat](https://www.kobana.com.br/white-hat).

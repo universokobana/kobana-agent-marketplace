@@ -10,8 +10,8 @@ Os servidores da Kobana seguem o padrão MCP, então qualquer cliente que aceite
 |---|---|
 | Transporte | Streamable HTTP (stateless). Alguns clientes chamam de `http`, `streamable-http` ou `streamableHttp` |
 | URL | A URL do produto abaixo, na raiz do host, sem caminho |
-| Autenticação | OAuth 2.1 com PKCE e registro dinâmico de cliente. Deixe client ID e secret vazios. Fora do Gateway Bancário, esses clientes recebem acesso somente leitura |
-| Autenticação alternativa | Header `Authorization: Bearer <token pessoal>`. Necessária para escrever fora do Gateway Bancário |
+| Autenticação | OAuth 2.1 com PKCE e registro dinâmico de cliente. Deixe client ID e secret vazios. Fora do Gateway Bancário e do Kadu, esses clientes recebem acesso somente leitura |
+| Autenticação alternativa | Header `Authorization: Bearer <token pessoal>`. Necessária para escrever fora do Gateway Bancário e do Kadu |
 | Subcontas (Gateway Bancário) | Header `X-Account-Uid: <uid>` |
 | Workspace (Inbox Autônomo) | Header `X-Workspace-Id: <id>`, quando a conta tem mais de um workspace |
 
@@ -26,6 +26,7 @@ Os servidores da Kobana seguem o padrão MCP, então qualquer cliente que aceite
 | Régua de Cobrança | `kobana-dunning` | `https://mcp.dunning.kobana.com.br` |
 | Dashboard Mágico | `kobana-dashboards` | `https://mcp.dashboards.kobana.com.br` |
 | Inbox Autônomo | `kobana-inbox` | `https://mcp.inbox.kobana.com.br` |
+| Kadu | `kadu` | `https://mcp.kadu.ia.br` |
 
 ## Configuração JSON genérica
 
