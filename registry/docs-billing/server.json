@@ -3,7 +3,7 @@
   "name": "br.com.kobana/docs-billing",
   "title": "Kobana Automatic Billing Docs",
   "description": "Public, read-only search of the Kobana Automatic Billing documentation. No sign-in.",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "websiteUrl": "https://docs.billing.kobana.com.br/en",
   "repository": {
     "url": "https://github.com/universokobana/kobana-agent-marketplace",

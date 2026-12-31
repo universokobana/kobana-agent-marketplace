@@ -1,6 +1,6 @@
 {
   "name": "kobana-start",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "description": "Get to know Kobana from your AI agent: what each product does, how it is priced and how it works. Open a Kobana account, subscribe to a plan or ask for a proposal. Public MCP server, no sign-in and no access to existing accounts.",
   "author": {
     "name": "Kobana",

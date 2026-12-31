@@ -3,7 +3,7 @@
   "name": "br.com.kobana/kadu",
   "title": "Kobana Kadu",
   "description": "Tasks, executions, pending items, schedules, webhooks and usage of Kadu, Kobana's AI agent.",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "websiteUrl": "https://docs.kadu.ia.br/en/mcp/overview/introduction",
   "repository": {
     "url": "https://github.com/universokobana/kobana-agent-marketplace",

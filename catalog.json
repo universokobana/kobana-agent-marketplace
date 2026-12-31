@@ -1,6 +1,6 @@
 {
   "$comment": "Single source of truth. Edit this file or src/, then run `npm run generate` to rebuild every plugin and manifest. Plugins without oauthWrite get a note that OAuth clients registered dynamically (Claude, ChatGPT) only read.",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "marketplace": {
     "name": "kobana-agent-marketplace",
     "displayName": "Kobana Agent Marketplace",

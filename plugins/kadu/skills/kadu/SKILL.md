@@ -4,7 +4,7 @@ description: "Operate Kadu, Kobana's AI agent for finance, through the kadu MCP 
 license: MIT
 metadata:
   author: Kobana
-  version: "2.3.0"
+  version: "2.4.0"
 ---
 
 # Kadu

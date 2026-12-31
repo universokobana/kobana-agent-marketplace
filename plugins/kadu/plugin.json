@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "kadu",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "description": "Kadu, Kobana's AI agent for finance, from your own AI agent: tasks, executions, pending items, schedules, environments, webhooks, usage and cost.",
   "author": {
     "name": "Kobana",

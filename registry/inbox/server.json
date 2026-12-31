@@ -3,7 +3,7 @@
   "name": "br.com.kobana/inbox",
   "title": "Kobana Autonomous Inbox",
   "description": "Inboxes, e-mails, AI agents, agent runs and webhooks of Kobana Autonomous Inbox.",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "websiteUrl": "https://docs.inbox.kobana.com.br/en/mcp/overview/introduction",
   "repository": {
     "url": "https://github.com/universokobana/kobana-agent-marketplace",
