@@ -19,7 +19,8 @@ concurrency:
 env:
   REGISTRY: https://registry.modelcontextprotocol.io
   PUBLISHER_VERSION: 1.8.45
-  PUBLISHER_SHA256: bc5788bfe84a5766eaed844a17116c12dc4ea1e90d840fa2fa723f7561d05a83
+  PUBLISHER_SHA256_AMD64: bc5788bfe84a5766eaed844a17116c12dc4ea1e90d840fa2fa723f7561d05a83
+  PUBLISHER_SHA256_ARM64: 6b938f772457b1e4986561d5d1cc3ccb005d46093d768d67c503bc25f92002bf
 
 jobs:
   publish:
@@ -27,7 +28,8 @@ jobs:
       github.repository_owner == 'universokobana' &&
       github.repository != 'universokobana/kobana-agent-marketplace' &&
       (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v'))
-    runs-on: ubuntu-latest
+    # The variable exists only for the maintainers' repository: the public one runs on ubuntu-latest.
+    runs-on: ${{ vars.CI_RUNNER_MICRO || 'ubuntu-latest' }}
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
@@ -46,9 +48,14 @@ jobs:
           esac
       - name: Install mcp-publisher
         run: |
+          case "$RUNNER_ARCH" in
+            X64) arch=amd64 sha256=$PUBLISHER_SHA256_AMD64 ;;
+            ARM64) arch=arm64 sha256=$PUBLISHER_SHA256_ARM64 ;;
+            *) echo "::error::No mcp-publisher for $RUNNER_ARCH."; exit 1 ;;
+          esac
           curl -fsSL --retry 3 -o "$RUNNER_TEMP/mcp-publisher.tar.gz" \
-            "https://github.com/modelcontextprotocol/registry/releases/download/v$PUBLISHER_VERSION/mcp-publisher_linux_amd64.tar.gz"
-          echo "$PUBLISHER_SHA256  $RUNNER_TEMP/mcp-publisher.tar.gz" | sha256sum --check
+            "https://github.com/modelcontextprotocol/registry/releases/download/v$PUBLISHER_VERSION/mcp-publisher_linux_$arch.tar.gz"
+          echo "$sha256  $RUNNER_TEMP/mcp-publisher.tar.gz" | sha256sum --check
           mkdir -p "$RUNNER_TEMP/bin"
           tar -xzf "$RUNNER_TEMP/mcp-publisher.tar.gz" -C "$RUNNER_TEMP/bin" mcp-publisher
           echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"

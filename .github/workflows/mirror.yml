@@ -22,7 +22,8 @@ jobs:
       github.repository_owner == 'universokobana' &&
       github.repository != 'universokobana/kobana-agent-marketplace' &&
       (github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v'))
-    runs-on: ubuntu-latest
+    # The variable exists only for the maintainers' repository: the public one runs on ubuntu-latest.
+    runs-on: ${{ vars.CI_RUNNER_MICRO || 'ubuntu-latest' }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -45,6 +46,12 @@ jobs:
           case "$GITHUB_REF" in refs/tags/*)
             git merge-base --is-ancestor HEAD origin/main || fail "The tag points to a commit that is not on main." ;;
           esac
+      - name: Install ssh where the runner lacks it
+        run: |
+          command -v ssh-keyscan >/dev/null || {
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq --no-install-recommends openssh-client
+          }
       - name: Push to the public repository
         env:
           PUBLIC_MIRROR_DEPLOY_KEY: ${{ secrets.PUBLIC_MIRROR_DEPLOY_KEY }}

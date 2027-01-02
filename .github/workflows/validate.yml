@@ -10,7 +10,8 @@ permissions:
 
 jobs:
   check:
-    runs-on: ubuntu-latest
+    # The variable exists only for the maintainers' repository: the public one runs on ubuntu-latest.
+    runs-on: ${{ vars.CI_RUNNER_SMALL || 'ubuntu-latest' }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
